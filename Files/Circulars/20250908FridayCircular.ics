@@ -1,0 +1,2355 @@
+BEGIN:VCALENDAR
+PRODID:-//Google Inc//Google Calendar 70.9054//EN
+VERSION:2.0
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Friday Circulars
+X-WR-TIMEZONE:Australia/Perth
+X-WR-CALDESC:Friday Circulars is brought to you by Midwest Yellow Ribbon fo
+ r Life and Fusion Australia.The late Kate Rickerby began it many years ago 
+ as a way to share information on training\, events\, and other op
+BEGIN:VTIMEZONE
+TZID:Australia/Perth
+X-LIC-LOCATION:Australia/Perth
+BEGIN:STANDARD
+TZOFFSETFROM:+0800
+TZOFFSETTO:+0800
+TZNAME:GMT+8
+DTSTART:19700101T000000
+END:STANDARD
+END:VTIMEZONE
+BEGIN:VEVENT
+DTSTART:20250912T100000Z
+DTEND:20250912T130000Z
+DTSTAMP:20250908T104006Z
+UID:54r11qfhurhukd35h93b1nriea@google.com
+CREATED:20250907T034603Z
+DESCRIPTION:<a target="_blank" href="https://events.humanitix.com/late-nigh
+ t-basketball-term-3-2025"><span><u><strong>Late Night Basketball</strong></
+ u></span></a><span> in <strong>Geraldton</strong> for young people aged 12 
+ – 18 years. Includes basketball matches\; dinner\; and transport home. At A
+ ctive West Stadium (238 Eighth Street\, Wonthella)\, presented by City of G
+ reater Geraldton with support from the Geraldton Buccaneers\, PCYC\, GSAC\,
+  MEEDAC\, Stephen Michael Foundation\, and headspace. Free\, but registrati
+ on essential as this is a ticketed\, locked-door event. </span>
+LAST-MODIFIED:20250907T034603Z
+LOCATION:238 Eighth St\, Wonthella WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Late Night Basketball
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250912T133000
+DTEND;TZID=Australia/Perth:20250912T143000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251212T155959Z;INTERVAL=2;BYDAY=FR
+DTSTAMP:20250908T104006Z
+UID:4j5v3gfu3a9083mviffhta0mku@google.com
+CREATED:20250907T033451Z
+DESCRIPTION:<a target="_blank" href="https://www.grams.asn.au/events/deadly
+ -talks-(reoccurring-fortnightly)/256"><span><u><strong>Deadly Talks</strong
+ ></u></span></a>. <span>Workshops\, Job skills\, and Group Activities for y
+ outh aged 15 – 20 who are not in school or work. Organised by Geraldton Reg
+ ional Aboriginal Medical Service (GRAMS)\, at Mitchell Street Community Cen
+ tre (75 Mitchell Street). Free\, just come. Then will continue fortnightly 
+ until 12</span><sup>th</sup><span> December. </span>
+LAST-MODIFIED:20250907T034629Z
+LOCATION:75 Mitchell St\, Spalding WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY: Deadly Talks
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250913T050000Z
+DTEND:20250913T080000Z
+DTSTAMP:20250908T104006Z
+UID:1l7ocnamlkf0e1rsm2vufn9ko0@google.com
+CREATED:20250907T034842Z
+DESCRIPTION:<br><br><a target="_blank" href="https://black-dog-institute.my
+ .salesforce-sites.com/forms/bdi_EducationMasterCourseIndividual?mstrCrsId=a
+ 1K1H000009RRwUUAW"><span><u><strong>Talking About Suicide in Practice</stro
+ ng></u></span></a><span>.</span><br><span><u><strong> </strong></u></span><
+ br><a target="_blank" href="https://www.wapha.org.au/about-us/our-prioritie
+ s/mental-health/suicide-prevention/#training"><span><u><strong>Suicidality 
+ education and Depression management Webinars</strong></u></span></a><span>\
+ , for GPs and other Allied Health Professionals\, delivered <strong>Online<
+ /strong> by the Black Dog Institute and supported by WA Primary Health Alli
+ ance (WAPHA) under the Australian Government’s Primary Health Networks Prog
+ ram. Most are free\, and registration is essential:</span><span> </span>
+LAST-MODIFIED:20250907T035143Z
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Talking About Suicide in Practice
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251106T050000Z
+DTEND:20251106T080000Z
+DTSTAMP:20250908T104006Z
+UID:3br49agdi80domk1qorjglilku@google.com
+CREATED:20250907T035218Z
+DESCRIPTION:<br><br><a href="https://www.google.com/url?q=https://black-dog
+ -institute.my.salesforce-sites.com/forms/bdi_EducationMasterCourseIndividua
+ l?mstrCrsId%3Da1K1H000009RRwUUAW&amp\;sa=D&amp\;source=calendar&amp\;usd=2&
+ amp\;usg=AOvVaw1hPSx-1Hf3QW1EKGrXXyW5" target="_blank"><span><u><strong>Tal
+ king About Suicide in Practice</strong></u></span></a><span>.</span><br><sp
+ an><u><strong> </strong></u></span><br><a href="https://www.google.com/url?
+ q=https://www.wapha.org.au/about-us/our-priorities/mental-health/suicide-pr
+ evention/%23training&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOv
+ Vaw2oahdnftNRydxN7WZ-eQJl" target="_blank"><span><u><strong>Suicidality edu
+ cation and Depression management Webinars</strong></u></span></a><span>\, f
+ or GPs and other Allied Health Professionals\, delivered <strong>Online</st
+ rong> by the Black Dog Institute and supported by WA Primary Health Allianc
+ e (WAPHA) under the Australian Government’s Primary Health Networks Program
+ . Most are free\, and registration is essential:</span><span> </span>
+LAST-MODIFIED:20250907T035218Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Talking About Suicide in Practice
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250919T010000Z
+DTEND:20250919T070000Z
+DTSTAMP:20250908T104006Z
+UID:48062a458mthtgm662u0i08o1n@google.com
+CREATED:20250907T035524Z
+DESCRIPTION:<br><br><a target="_blank" href="https://black-dog-institute.my
+ .salesforce-sites.com/forms/bdi_EducationMasterCourseIndividual?mstrCrsId=a
+ 1K1H000009QhlJUAS"><span><u><strong>Advanced Training in Suicide Prevention
+  (multidisciplinary) - Blended Learning</strong></u></span></a><br><br><br>
+ <a target="_blank" href="https://www.wapha.org.au/about-us/our-priorities/m
+ ental-health/suicide-prevention/#training"><span><u><strong>Suicidality edu
+ cation and Depression management Webinars</strong></u></span></a><span>\, f
+ or GPs and other Allied Health Professionals\, delivered <strong>Online</st
+ rong> by the Black Dog Institute and supported by WA Primary Health Allianc
+ e (WAPHA) under the Australian Government’s Primary Health Networks Program
+ . Most are </span>
+LAST-MODIFIED:20250907T035524Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Advanced Training in Suicide Prevention (multidisciplinary) - Blend
+ ed Learning
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251025T010000Z
+DTEND:20251025T070000Z
+DTSTAMP:20250908T104006Z
+UID:3bq3orj7krt17g426b6k1bs0na@google.com
+CREATED:20250907T035553Z
+DESCRIPTION:<br><br><a href="https://www.google.com/url?q=https://black-dog
+ -institute.my.salesforce-sites.com/forms/bdi_EducationMasterCourseIndividua
+ l?mstrCrsId%3Da1K1H000009QhlJUAS&amp\;sa=D&amp\;source=calendar&amp\;usd=2&
+ amp\;usg=AOvVaw2-3Zp00svEPVie_M2LeAqL" target="_blank"><span><u><strong>Adv
+ anced Training in Suicide Prevention (multidisciplinary) - Blended Learning
+ </strong></u></span></a><br><br><br><a href="https://www.google.com/url?q=h
+ ttps://www.wapha.org.au/about-us/our-priorities/mental-health/suicide-preve
+ ntion/%23training&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw
+ 2oahdnftNRydxN7WZ-eQJl" target="_blank"><span><u><strong>Suicidality educat
+ ion and Depression management Webinars</strong></u></span></a><span>\, for 
+ GPs and other Allied Health Professionals\, delivered <strong>Online</stron
+ g> by the Black Dog Institute and supported by WA Primary Health Alliance (
+ WAPHA) under the Australian Government’s Primary Health Networks Program. M
+ ost are </span>
+LAST-MODIFIED:20250907T035553Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Advanced Training in Suicide Prevention (multidisciplinary) - Blend
+ ed Learning
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251010T010000Z
+DTEND:20251010T070000Z
+DTSTAMP:20250908T104006Z
+UID:1tj3gfi76p8ccglo41fif74d77@google.com
+CREATED:20250907T035721Z
+DESCRIPTION:<br><a target="_blank" href="https://black-dog-institute.my.sal
+ esforce-sites.com/forms/bdi_EducationMasterCourseIndividual?mstrCrsId=a1K1H
+ 000009RB7DUAW"><span><u><strong>Dealing with Depression in Rural Australia 
+ (multidisciplinary) - Blended Learning</strong></u></span></a><span> </span
+ ><br><span> </span><br><br><a target="_blank" href="https://www.wapha.org.a
+ u/about-us/our-priorities/mental-health/suicide-prevention/#training"><span
+ ><u><strong>Suicidality education and Depression management Webinars</stron
+ g></u></span></a><span>\, for GPs and other Allied Health Professionals\, d
+ elivered <strong>Online</strong> by the Black Dog Institute and supported b
+ y WA Primary Health Alliance (WAPHA) under the Australian Government’s Prim
+ ary Health Networks Program. Most are free\, and registration is essential<
+ /span><span> </span>
+LAST-MODIFIED:20250907T035721Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Dealing with Depression in Rural Australia (multidisciplinary) - Bl
+ ended Learning 
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251006T090000
+DTEND;TZID=Australia/Perth:20251006T160000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251007T155959Z;BYDAY=MO,TU
+DTSTAMP:20250908T104006Z
+UID:4pmlt391n9denfk1rjeohqrmhb@google.com
+CREATED:20250907T040413Z
+DESCRIPTION:<br><a href="https://forms.cloud.microsoft/pages/responsepage.a
+ spx?id=nTEPxlv-n0ur_T_n_KYLDj2ehEsZcTpFrSmNqqdzIztUNzcxUUUzQktTR0ROSTJPSUhC
+ OUtOODJSUC4u&fbclid=IwY2xjawL4XR9leHRuA2FlbQIxMABicmlkETFvb1N0dFU1N1ZlTWxwc
+ 01CAR6OgRhkox-Umvt9YrXjeGDlko7qbYaHgFyc9MUxEcQZ1GYexWeD86Dh_0C9Kw_aem_VciqN
+ NqMLNWwQeufaC45Mw" target="_blank"><span><u><b>Ngala Mental Health Training
+ </b></u></span></a><span>\, in <b>Carnarvon</b> and <b>Geraldton</b>. Ngala
+  is offering a series of full-day and two-day mental health training sessio
+ ns designed to build practical skills and support mental wellbeing\, for an
+ yone in the community. The facilitators are LIIFT Learning. Free\, registra
+ tion essential. All training days are 9 am – 4 pm. Opportunities are</span>
+ <br><a href="https://www.facebook.com/photo/?fbid=1163249919162108&amp\;set
+ =a.557687406385032&amp\;__cft__[0]=AZUqc9mJ5uSewHi4GD_lCcP69j6paqCy_4JNeVyg
+ x-GWlta7BrY8WWq_b0isYBbTaFgffYdSnIOWnpJj_qwyTpLnauOCYibwJcVPWbabsVszy1c8_GG
+ 8G6HeP6isSclpOTHSvqB_iQLBENOtXPbmrsKxHPDtl2N0zocbHSuJf8oHmQCvfCiYumgQmEuapX
+ e0_FLrWYGGB_Fwp6yOmM0tYqS2SZgY64-D4TFnbcME602_Ng&amp\;__tn__=EH-y-R"><br><b
+ r><br><br><span></span></a><a href="https://www.facebook.com/photo/?fbid=11
+ 63249919162108&amp\;set=a.557687406385032&amp\;__cft__[0]=AZUqc9mJ5uSewHi4G
+ D_lCcP69j6paqCy_4JNeVygx-GWlta7BrY8WWq_b0isYBbTaFgffYdSnIOWnpJj_qwyTpLnauOC
+ YibwJcVPWbabsVszy1c8_GG8G6HeP6isSclpOTHSvqB_iQLBENOtXPbmrsKxHPDtl2N0zocbHSu
+ Jf8oHmQCvfCiYumgQmEuapXe0_FLrWYGGB_Fwp6yOmM0tYqS2SZgY64-D4TFnbcME602_Ng&amp
+ \;__tn__=EH-y-R"></a>
+LAST-MODIFIED:20250907T040534Z
+LOCATION:24 Gregory St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Ngala Mental Health Training: Compassion Fatigue & Trauma
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251021T010000Z
+DTEND:20251021T080000Z
+DTSTAMP:20250908T104006Z
+UID:2cpq1eu16bs8uebkj1ckhdip71@google.com
+CREATED:20250907T040619Z
+DESCRIPTION:<br><a href="https://www.google.com/url?q=https://forms.cloud.m
+ icrosoft/pages/responsepage.aspx?id%3DnTEPxlv-n0ur_T_n_KYLDj2ehEsZcTpFrSmNq
+ qdzIztUNzcxUUUzQktTR0ROSTJPSUhCOUtOODJSUC4u%26fbclid%3DIwY2xjawL4XR9leHRuA2
+ FlbQIxMABicmlkETFvb1N0dFU1N1ZlTWxwc01CAR6OgRhkox-Umvt9YrXjeGDlko7qbYaHgFyc9
+ MUxEcQZ1GYexWeD86Dh_0C9Kw_aem_VciqNNqMLNWwQeufaC45Mw&amp\;sa=D&amp\;source=
+ calendar&amp\;usd=2&amp\;usg=AOvVaw2LKVZaDLI43JCHHedrVEba" target="_blank">
+ <span><u><b>Ngala Mental Health Training</b></u></span></a><span>\, in <b>C
+ arnarvon</b> and <b>Geraldton</b>. Ngala is offering a series of full-day a
+ nd two-day mental health training sessions designed to build practical skil
+ ls and support mental wellbeing\, for anyone in the community. The facilita
+ tors are LIIFT Learning. Free\, registration essential. All training days a
+ re 9 am – 4 pm. Opportunities are</span><br><a href="https://www.google.com
+ /url?q=https://www.facebook.com/photo/?fbid%3D1163249919162108%26set%3Da.55
+ 7687406385032%26__cft__%5B0%5D%3DAZUqc9mJ5uSewHi4GD_lCcP69j6paqCy_4JNeVygx-
+ GWlta7BrY8WWq_b0isYBbTaFgffYdSnIOWnpJj_qwyTpLnauOCYibwJcVPWbabsVszy1c8_GG8G
+ 6HeP6isSclpOTHSvqB_iQLBENOtXPbmrsKxHPDtl2N0zocbHSuJf8oHmQCvfCiYumgQmEuapXe0
+ _FLrWYGGB_Fwp6yOmM0tYqS2SZgY64-D4TFnbcME602_Ng%26__tn__%3DEH-y-R&amp\;sa=D&
+ amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw2j6mxl9rVdUkxklcRUO1sL" targ
+ et="_blank"><br><br><br><br><span></span></a><a href="https://www.google.co
+ m/url?q=https://www.facebook.com/photo/?fbid%3D1163249919162108%26set%3Da.5
+ 57687406385032%26__cft__%5B0%5D%3DAZUqc9mJ5uSewHi4GD_lCcP69j6paqCy_4JNeVygx
+ -GWlta7BrY8WWq_b0isYBbTaFgffYdSnIOWnpJj_qwyTpLnauOCYibwJcVPWbabsVszy1c8_GG8
+ G6HeP6isSclpOTHSvqB_iQLBENOtXPbmrsKxHPDtl2N0zocbHSuJf8oHmQCvfCiYumgQmEuapXe
+ 0_FLrWYGGB_Fwp6yOmM0tYqS2SZgY64-D4TFnbcME602_Ng%26__tn__%3DEH-y-R&amp\;sa=D
+ &amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw2j6mxl9rVdUkxklcRUO1sL" tar
+ get="_blank"></a>
+LAST-MODIFIED:20250907T040619Z
+LOCATION:24 Gregory St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Ngala Mental Health Training: Effective Communication
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251022T090000
+DTEND;TZID=Australia/Perth:20251022T160000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251007T155959Z;BYDAY=MO,TU
+DTSTAMP:20250908T104006Z
+UID:532dt67joaenmddcgehaf38pkm@google.com
+CREATED:20250907T040703Z
+DESCRIPTION:<span> <strong>Workplace Resilience &amp\; Stress Management</s
+ trong></span><br><a href="https://forms.cloud.microsoft/pages/responsepage.
+ aspx?id=nTEPxlv-n0ur_T_n_KYLDj2ehEsZcTpFrSmNqqdzIztUNzcxUUUzQktTR0ROSTJPSUh
+ COUtOODJSUC4u&fbclid=IwY2xjawL4XR9leHRuA2FlbQIxMABicmlkETFvb1N0dFU1N1ZlTWxw
+ c01CAR6OgRhkox-Umvt9YrXjeGDlko7qbYaHgFyc9MUxEcQZ1GYexWeD86Dh_0C9Kw_aem_Vciq
+ NNqMLNWwQeufaC45Mw" target="_blank"><span><u><b>Ngala Mental Health Trainin
+ g</b></u></span></a><span>\, in <b>Carnarvon</b> and <b>Geraldton</b>. Ngal
+ a is offering a series of full-day and two-day mental health training sessi
+ ons designed to build practical skills and support mental wellbeing\, for a
+ nyone in the community. The facilitators are LIIFT Learning. Free\, registr
+ ation essential. All training days are 9 am – 4 pm. Opportunities are</span
+ ><br><a href="https://www.facebook.com/photo/?fbid=1163249919162108&set=a.5
+ 57687406385032&__cft__[0]=AZUqc9mJ5uSewHi4GD_lCcP69j6paqCy_4JNeVygx-GWlta7B
+ rY8WWq_b0isYBbTaFgffYdSnIOWnpJj_qwyTpLnauOCYibwJcVPWbabsVszy1c8_GG8G6HeP6is
+ SclpOTHSvqB_iQLBENOtXPbmrsKxHPDtl2N0zocbHSuJf8oHmQCvfCiYumgQmEuapXe0_FLrWYG
+ GB_Fwp6yOmM0tYqS2SZgY64-D4TFnbcME602_Ng&__tn__=EH-y-R" target="_blank"><br>
+ <br><br><br><span></span></a><a href="https://www.facebook.com/photo/?fbid=
+ 1163249919162108&set=a.557687406385032&__cft__[0]=AZUqc9mJ5uSewHi4GD_lCcP69
+ j6paqCy_4JNeVygx-GWlta7BrY8WWq_b0isYBbTaFgffYdSnIOWnpJj_qwyTpLnauOCYibwJcVP
+ WbabsVszy1c8_GG8G6HeP6isSclpOTHSvqB_iQLBENOtXPbmrsKxHPDtl2N0zocbHSuJf8oHmQC
+ vfCiYumgQmEuapXe0_FLrWYGGB_Fwp6yOmM0tYqS2SZgY64-D4TFnbcME602_Ng&__tn__=EH-y
+ -R" target="_blank"></a>
+LAST-MODIFIED:20250907T040704Z
+LOCATION:24 Gregory St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Ngala Mental Health Training:  Workplace Resilience & Stress Manage
+ ment
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T010000Z
+DTEND:20250916T020000Z
+DTSTAMP:20250908T104006Z
+UID:466bgm693iroakpcrckq4q6n84@google.com
+CREATED:20250907T041049Z
+DESCRIPTION:<br><a target="_blank" href="https://events.humanitix.com/under
+ standing-the-ndis-self-managing-an-ndis-plan"><span><u><b>Understanding the
+  NDIS Webinar series: Self Managing an NDIS Plan</b></u></span></a><span>\,
+  offered <b>Online</b>\, for people with disability\, families\, and carers
+ . Provided by the National Disability Insurance Agency (NDIA). Free\, regis
+ tration essential also on: Wednesday 24</span><sup>th</sup><span> September
+ \, 11 am – 12 noon</span><br><span> </span><br><span> </span><span></span>
+LAST-MODIFIED:20250907T041049Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Understanding the NDIS Webinar series: Self Managing an NDIS Plan
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250924T030000Z
+DTEND:20250924T040000Z
+DTSTAMP:20250908T104006Z
+UID:1pgmtfe57aak0dg6c67covjhpf@google.com
+CREATED:20250907T041222Z
+DESCRIPTION:<br><a href="https://www.google.com/url?q=https://events.humani
+ tix.com/understanding-the-ndis-self-managing-an-ndis-plan&amp\;sa=D&amp\;so
+ urce=calendar&amp\;usd=2&amp\;usg=AOvVaw1zjRbcwdiZZKilQk4OW_1j" target="_bl
+ ank"><span><u><b>Understanding the NDIS Webinar series: Self Managing an ND
+ IS Plan</b></u></span></a><span>\, offered <b>Online</b>\, for people with 
+ disability\, families\, and carers. Provided by the National Disability Ins
+ urance Agency (NDIA). Free\, registration essential also on: Wednesday 24</
+ span><sup>th</sup><span> September\, 11 am – 12 noon</span><br><span> </spa
+ n><br><span> </span><span></span>
+LAST-MODIFIED:20250907T041222Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Understanding the NDIS Webinar series: Self Managing an NDIS Plan
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251009T080000Z
+DTEND:20251009T093000Z
+DTSTAMP:20250908T104006Z
+UID:19lfs10lmiffrjq24iv0ed20po@google.com
+CREATED:20250907T041554Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/files/ad342d2e-e2b1-b589-f8aa-1c7fd7ba4eaf/Free_Parent_am
+ p_Carer_Webinars.pdf"><span><u><strong>Teen Mental Health Matters Webinar</
+ strong></u></span></a><span>\, an <strong>Online</strong> session. This Bla
+ ck Dog Institute national webinar is for parents\, carers\, and guardians o
+ f teen-aged youth to learn more about adolescent mental health and how to b
+ est support and connect with their young person during tough times. Free\, 
+ registration essential\, repeated every couple of weeks in fourth school te
+ rm.</span>
+LAST-MODIFIED:20250907T041554Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Teen Mental Health Matters Webinar
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251009T084500
+DTEND;TZID=Australia/Perth:20251009T163000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251010T155959Z;BYDAY=FR,TH
+DTSTAMP:20250908T104006Z
+UID:1vhcijse47ru3dnhrvnvbphei1@google.com
+CREATED:20250907T043806Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="https://mhfa.my.site.com/M
+ HFA/s/direct-course-link?course=Q10PBe&amp\;exp=false"><span><u><strong>Abo
+ riginal Youth</strong></u></span></a><span><u><strong>\, </strong></u></spa
+ n><span>by Julgara Maga\, $400</span></li></ul><br><span><b>Mental Health F
+ irst Aid (MHFA)</b>\, across the <b>Midwest</b> and <b>Gascoyne</b>. MHFA i
+ s the help given to someone developing a mental health problem or in a ment
+ al health crisis. The first aid is given until appropriate professional tre
+ atment is received or until the crisis resolves. This training is effective
+  in improving mental health literacy\, reducing stigma\, and increasing hel
+ ping behaviours. There are these course types available</span><br><br><span
+ >* a Standard 2-day course\;</span><span> <br></span><span>* a Youth versio
+ n for those supporting an adolescent (12-18 years)\;</span><span> <br></spa
+ n><span>* an Older person version for those supporting people over age 65\;
+ </span><span> <br></span><span>* an Aboriginal version for those supporting
+  Aboriginal people\;</span><span> <br></span><span><b>Updated</b> <i> an </
+ i></span><a href="https://mcusercontent.com/324d10642741d4519d8bac935/files
+ /bcba0d37-2d2b-8dbf-520d-b7a922bd0de5/Youth_AMHFA_Course_Flyer.01.pdf" targ
+ et="_blank"><span><i><u>Aboriginal Youth version</u></i></span></a><span><i
+ > for those supporting Aboriginal young people (12-29 years – this is the “
+ mob definition”\, including young adults – rather than the standard 12-18 y
+ ears definition)\;</i></span><span><i> <br></i></span><span> a half-day Ref
+ resher course to renew after 3 years\;</span><span> <br></span><span>* a ha
+ lf-day course in Non-Suicidal Self-Injury (NSSI)\;</span><span> <br></span>
+ <span>* a half-day course in Conversations About Suicide (CAS)\;</span><spa
+ n> <br></span><span>* a half-day ConNetica course\, Conversations for Life 
+ (CFL)\; and</span><span> <br></span><span>* Occasional refresher seminars f
+ or MHFAiders.</span><span> <br></span><span>Some are free\; others have a c
+ harge. Registration is always required:</span><span> </span><br><br><span><
+ span></span></span>
+LAST-MODIFIED:20250907T043806Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Aboriginal Youth Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251023T084500
+DTEND;TZID=Australia/Perth:20251023T133000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251024T155959Z;BYDAY=TH,FR
+DTSTAMP:20250908T104006Z
+UID:60apfmkj9vk52h0gapvqo5je6a@google.com
+CREATED:20250907T044751Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="mailto:Georgina.Gillman@he
+ alth.wa.gov.au?subject=Carnarvon%20MHFA"><span><u><strong>Standard</strong>
+ </u></span></a><span>\, in <strong>Carnarvon</strong>\, by WACHS\, free.</s
+ pan><span> </span><br></li></ul><span><b>Mental Health First Aid (MHFA)</b>
+ \, across the <b>Midwest</b> and <b>Gascoyne</b>. MHFA is the help given to
+  someone developing a mental health problem or in a mental health crisis. T
+ he first aid is given until appropriate professional treatment is received 
+ or until the crisis resolves. This training is effective in improving menta
+ l health literacy\, reducing stigma\, and increasing helping behaviours. Th
+ ere are these course types available</span><br><br><br><span><span></span><
+ /span>
+LAST-MODIFIED:20250907T044807Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Sandard Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251107T004500Z
+DTEND:20251107T050000Z
+DTSTAMP:20250908T104006Z
+UID:4m5e5p2jlarc7ks7hirb1v46fn@google.com
+CREATED:20250907T044945Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="https://www.yellowribbonmi
+ dwest.org.au/"><span><u><strong>Refresher</strong></u></span></a><span>\, i
+ n <strong>Geraldton</strong>\, by Yellow Ribbon\, $50</span><span> </span><
+ br></li></ul><span><b>Mental Health First Aid (MHFA)</b>\, across the <b>Mi
+ dwest</b> and <b>Gascoyne</b>. MHFA is the help given to someone developing
+  a mental health problem or in a mental health crisis. The first aid is giv
+ en until appropriate professional treatment is received or until the crisis
+  resolves. This training is effective in improving mental health literacy\,
+  reducing stigma\, and increasing helping behaviours. There are these cours
+ e types available</span><br><br><br><span><span></span></span>
+LAST-MODIFIED:20250907T044945Z
+LOCATION:24 Gregory St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Refresher Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250912T084500
+DTEND;TZID=Australia/Perth:20250912T163000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20250919T155959Z;BYDAY=FR
+DTSTAMP:20250908T104006Z
+UID:54l65ve73ue3gg3ant1dq3qbk6@google.com
+CREATED:20250907T042407Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="https://www.yellowribbonmi
+ dwest.org.au/"><span><u><strong>Standard</strong></u></span></a><span>\, in
+  <strong>Geraldton</strong>\, by Yellow Ribbon\, $50</span><span> </span><h
+ 3></h3></li></ul><span><b>Mental Health First Aid (MHFA)</b>\, across the <
+ b>Midwest</b> and <b>Gascoyne</b>. MHFA is the help given to someone develo
+ ping a mental health problem or in a mental health crisis. The first aid is
+  given until appropriate professional treatment is received or until the cr
+ isis resolves. This training is effective in improving mental health litera
+ cy\, reducing stigma\, and increasing helping behaviours. There are these c
+ ourse types available</span><br><br><br><span><span></span></span>
+LAST-MODIFIED:20250907T044957Z
+LOCATION:24 Gregory St\, Geraldton WA 6530\, Australia
+SEQUENCE:2
+STATUS:CONFIRMED
+SUMMARY:Standard Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251110T084500
+DTEND;TZID=Australia/Perth:20251110T130000
+RRULE:FREQ=WEEKLY;WKST=SU;COUNT=1;BYDAY=MO,TU
+DTSTAMP:20250908T104006Z
+UID:44r5an3orqnvshpebd4nm2nqti@google.com
+CREATED:20250907T045154Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="mailto:Georgina.Gillman@he
+ alth.wa.gov.au?subject=Exmouth%20Youth%20MHFA"><span><u><strong>Youth</stro
+ ng></u></span></a><span>\, in <strong>Exmouth</strong>\, by WACHS\, free.</
+ span><br></li></ul><span><b>Mental Health First Aid (MHFA)</b>\, across the
+  <b>Midwest</b> and <b>Gascoyne</b>. MHFA is the help given to someone deve
+ loping a mental health problem or in a mental health crisis. The first aid 
+ is given until appropriate professional treatment is received or until the 
+ crisis resolves. This training is effective in improving mental health lite
+ racy\, reducing stigma\, and increasing helping behaviours. There are these
+  course types available</span><br><br><br><span><span></span></span>
+LAST-MODIFIED:20250907T045154Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Youth Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251114T084500
+DTEND;TZID=Australia/Perth:20251114T163000
+RRULE:FREQ=WEEKLY;WKST=SU;COUNT=2;BYDAY=FR
+DTSTAMP:20250908T104006Z
+UID:7qaddqggi6ciufjee97prhhl2p@google.com
+CREATED:20250907T045342Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="https://www.yellowribbonmi
+ dwest.org.au/"><span><u><strong>Standard</strong></u></span></a><span>\, in
+  <strong>Geraldton</strong>\, by Yellow Ribbon\, $50</span><br><h3></h3></l
+ i></ul><span><b>Mental Health First Aid (MHFA)</b>\, across the <b>Midwest<
+ /b> and <b>Gascoyne</b>. MHFA is the help given to someone developing a men
+ tal health problem or in a mental health crisis. The first aid is given unt
+ il appropriate professional treatment is received or until the crisis resol
+ ves. This training is effective in improving mental health literacy\, reduc
+ ing stigma\, and increasing helping behaviours. There are these course type
+ s available</span><br><br><br><span><span></span></span>
+LAST-MODIFIED:20250907T045342Z
+LOCATION:24 Gregory St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Standard Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251124T084500
+DTEND;TZID=Australia/Perth:20251124T163000
+RRULE:FREQ=DAILY;WKST=SU;COUNT=2
+DTSTAMP:20250908T104006Z
+UID:75gj2rgbf4iriqqjim6i0oq989@google.com
+CREATED:20250907T045615Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="https://mhfa.my.site.com/M
+ HFA/s/direct-course-link?course=Wrh3Hy&amp\;exp=false"><span><u><strong>Abo
+ riginal Youth</strong></u></span></a><span>\, in <strong>Geraldton</strong>
+ \, by Julgara Maga\, $400</span><span> </span><h3></h3></li></ul><span><b>M
+ ental Health First Aid (MHFA)</b>\, across the <b>Midwest</b> and <b>Gascoy
+ ne</b>. MHFA is the help given to someone developing a mental health proble
+ m or in a mental health crisis. The first aid is given until appropriate pr
+ ofessional treatment is received or until the crisis resolves. This trainin
+ g is effective in improving mental health literacy\, reducing stigma\, and 
+ increasing helping behaviours. There are these course types available</span
+ ><br><br><br><span><span></span></span>
+LAST-MODIFIED:20250907T045615Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Aboriginal Youth Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251204T084500
+DTEND;TZID=Australia/Perth:20251204T130000
+RRULE:FREQ=DAILY;COUNT=2
+DTSTAMP:20250908T104006Z
+UID:2d7ot6on25t4l982cg03mdo9f4@google.com
+CREATED:20250907T045743Z
+DESCRIPTION:<ul><li><br><a target="_blank" href="mailto:Georgina.Gillman@he
+ alth.wa.gov.au?subject=Dongara%20MHFA"><span><u><strong>Standard</strong></
+ u></span></a><span>\, in <strong>Dongara</strong>\, by WACHS\, free</span><
+ br></li></ul><span><b>Mental Health First Aid (MHFA)</b>\, across the <b>Mi
+ dwest</b> and <b>Gascoyne</b>. MHFA is the help given to someone developing
+  a mental health problem or in a mental health crisis. The first aid is giv
+ en until appropriate professional treatment is received or until the crisis
+  resolves. This training is effective in improving mental health literacy\,
+  reducing stigma\, and increasing helping behaviours. There are these cours
+ e types available</span><br><br><br><span><span></span></span>
+LAST-MODIFIED:20250907T045743Z
+LOCATION:Dongara WA 6525\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Standard Mental Health First Aid (MHFA)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250912T100000
+DTEND;TZID=Australia/Perth:20250912T120000
+RRULE:FREQ=WEEKLY;WKST=SU;COUNT=3;BYDAY=FR
+DTSTAMP:20250908T104006Z
+UID:0ift13oqhpbu36p3j90gugq33o@google.com
+CREATED:20250907T050340Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/files/13c4afb3-bd60-868c-2f47-fb7f1ab94025/Connecting_Car
+ ers_Peer_Group_Flyer.pdf"><span><u><strong>Connecting Carers Peer Support G
+ roup</strong></u></span></a><span>\, in <strong>Geraldton</strong>. This 4-
+ week peer support group is for new carers of people with a disability\, who
+  are looking for support and connection. Organised by the Empowered Togethe
+ r WA\, at their office (15 Durlacher Street). Free\, registration essential
+ \, as is commitment to all four sessions. </span><span></span><br><br><span
+ ></span>
+LAST-MODIFIED:20250907T050340Z
+LOCATION:15 Durlacher St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Connecting Carers Peer Support Group
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251017T020000Z
+DTEND:20251017T040000Z
+DTSTAMP:20250908T104006Z
+UID:33ft72o21enb61iolrbaba9os2@google.com
+CREATED:20250907T050458Z
+DESCRIPTION:<a href="https://mcusercontent.com/324d10642741d4519d8bac935/fi
+ les/13c4afb3-bd60-868c-2f47-fb7f1ab94025/Connecting_Carers_Peer_Group_Flyer
+ .pdf" target="_blank"><span><u><b>Connecting Carers Peer Support Group</b><
+ /u></span></a><span>\, in <b>Geraldton</b>. This 4-week peer support group 
+ is for new carers of people with a disability\, who are looking for support
+  and connection. Organised by the Empowered Together WA\, at their office (
+ 15 Durlacher Street). Free\, registration essential\, as is commitment to a
+ ll four sessions. </span><span></span><br><br><span></span><br><span></span
+ >
+LAST-MODIFIED:20250907T050458Z
+LOCATION:15 Durlacher St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Connecting Carers Peer Support Group
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250916T090000
+DTEND;TZID=Australia/Perth:20250916T150000
+RRULE:FREQ=DAILY;COUNT=2
+DTSTAMP:20250908T104006Z
+UID:5s8ampp8p0ju5bap80c4h8g5he@google.com
+CREATED:20250907T050651Z
+DESCRIPTION:<br><a target="_blank" href="https://www.grams.asn.au/events/re
+ covering-and-healing-after-fdv-retreat/257"><span><u><strong>Recovery and H
+ ealing After FDV Retreat</strong></u></span></a><span>\, in <strong>Geraldt
+ on</strong>. This two-day event is to support women aged 15+ who are rebuil
+ ding their lives after family and domestic violence. The first morning will
+  be an opportunity to meet local services\; and </span><a target="_blank" h
+ ref="https://mcusercontent.com/324d10642741d4519d8bac935/files/ca86c4ba-713
+ 7-00c8-ba1e-46d4e82ff0ee/Recovery_and_Healing_Retreat_PROGRAM.pdf"><span><u
+ >the remainder of the time</u></span></a><span> will be Group sessions on s
+ elf-esteem\, financial planning\, legal support\, empowerment\, healing\, a
+ nd holistic health. Organised by DV Assist\, with support from a range of l
+ ocal services\, at Geraldton Multipurpose Centre (250 Marine Terrace). Free
+ \, just turn up on the Tuesday morning\; </span><a target="_blank" href="ht
+ tps://events.humanitix.com/host/dvassist"><span><u>sign up for the other se
+ ssions</u></span></a><span>. Creche can be booked for the Wednesday session
+ s. </span><br><p><span></span></p>
+LAST-MODIFIED:20250907T050651Z
+LOCATION:250 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Recovery and Healing After FDV Retreat
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T013000Z
+DTEND:20250916T033000Z
+DTSTAMP:20250908T104006Z
+UID:7dhd3n7umqgih8395uiosvub2v@google.com
+CREATED:20250907T051309Z
+DESCRIPTION:<br><a target="_blank" href="https://www.facebook.com/events/56
+ 3255596863201"><span><u><strong>A Guide to Toilet Training</strong></u></sp
+ an></a><span>\, in <strong>Geraldton</strong>. This workshop gives parents 
+ and carers some strategies to help encourage toddlers to toilet independent
+ ly. Explore toilet training with a local Child Health Nurse and Toileting T
+ eam guest speaker. Consider why some challenges happen. Learn the skills ch
+ ildren need to get into a good routine. Provided by Ngala Midwest\, at the 
+ Child &amp\; Parent Centre (13 Hovea Street\, Rangeway)\, with crèche avail
+ able. Free\, registration essential.</span>
+LAST-MODIFIED:20250907T051309Z
+LOCATION:13 Hovea St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:A Guide to Toilet Training
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251014T013000Z
+DTEND:20251014T033000Z
+DTSTAMP:20250908T104006Z
+UID:0qf3f8p8o5mpkqd7nlbkd97jsq@google.com
+CREATED:20250907T051329Z
+DESCRIPTION:<br><a href="https://www.google.com/url?q=https://www.facebook.
+ com/events/563255596863201&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;u
+ sg=AOvVaw0ic0cQIWbuE9Y53ercIgUv" target="_blank"><span><u><strong>A Guide t
+ o Toilet Training</strong></u></span></a><span>\, in <strong>Geraldton</str
+ ong>. This workshop gives parents and carers some strategies to help encour
+ age toddlers to toilet independently. Explore toilet training with a local 
+ Child Health Nurse and Toileting Team guest speaker. Consider why some chal
+ lenges happen. Learn the skills children need to get into a good routine. P
+ rovided by Ngala Midwest\, at the Child &amp\; Parent Centre (13 Hovea Stre
+ et\, Rangeway)\, with crèche available. Free\, registration essential.</spa
+ n>
+LAST-MODIFIED:20250907T051329Z
+LOCATION:13 Hovea St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:A Guide to Toilet Training
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250916T083000Z
+DTEND:20250916T130000Z
+DTSTAMP:20250908T104006Z
+UID:5t0j0aojsnfe09c924dnbct769@google.com
+CREATED:20250907T051431Z
+DESCRIPTION:<br><a target="_blank" href="https://www.activ.asn.au/pathways/
+ courses/chc43315-certificate-iv-in-mental-health/"><span><u><strong>Certifi
+ cate IV in Mental Health</strong></u></span></a><span>\, delivered <strong>
+ Online</strong>. Commencement of a 10-month weekly online training course f
+ or existing workers in the community services sector\, or those who are loo
+ king to transition into the sector. Provided by Activ Pathways. Fee free th
+ anks to the WA Government initiative. </span>
+LAST-MODIFIED:20250907T051431Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Certificate IV in Mental Health\, delivered Online.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250917T020000Z
+DTEND:20250917T040000Z
+DTSTAMP:20250908T104006Z
+UID:7jabticm5elge6pehklmoke6tv@google.com
+CREATED:20250907T051941Z
+DESCRIPTION:<br><a target="_blank" href="https://events.humanitix.com/marke
+ ting-basics-for-small-business-p2e7p3h8"><span><u><strong>Marketing Basics 
+ for Small Business</strong></u></span></a><span>\, in <strong>Geraldton</st
+ rong></span><br><span><strong> </strong></span><br>This workshop is designe
+ d to help Start Ups and Small Business owners understand and apply fundamen
+ tal marketing principles. Attendees will gain practical tools and strategie
+ s to promote their business\, attract ideal customers\, and build branding.
+ <span><strong> </strong></span><br><span><strong> </strong></span><br><br><
+ a target="_blank" href="https://events.humanitix.com/host/sbdc-regional-mid
+ -west-gascoyne"><span><u><strong>Regional Small Business Development Course
+ s</strong></u></span></a><span>\, across the <strong>Midwest</strong> and <
+ strong>Gascoyne</strong> and <strong>Online</strong>. Free business advice 
+ (1:1) and training workshops for small businesses and startups (anyone with
+  an ABN qualifies)\, funded by the State Government and delivered locally b
+ y IPS Management Consultants. Upcoming workshops\, registration essential</
+ span>
+LAST-MODIFIED:20250907T051941Z
+LOCATION:4/17 Chapman Rd\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:RSBDC: Marketing Basics for Small Business\, in Geraldton
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250918T023000Z
+DTEND:20250918T033000Z
+DTSTAMP:20250908T104006Z
+UID:7gpefr3cbpf7g0fbulq2pq5c9d@google.com
+CREATED:20250907T052203Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/files/853e335f-2980-019c-e6ab-2498587c158f/4._Deceased_Es
+ tate_18_September_2025.pdf"><span><u><strong>Free Community Legal Informati
+ on Session: “Deceased Estates”</strong></u></span></a><span>\, in <strong>G
+ eraldton</strong>\, organised by Regional Alliance West (RAW) at Lotteries 
+ House – Conference Room (1</span><sup>st</sup><span> Floor\, 114 Sanford St
+ reet). Free\, registration essential. </span>
+LAST-MODIFIED:20250907T052203Z
+LOCATION:114 Sanford St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Free Community Legal Information Session: “Deceased Estates”
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250918T043000Z
+DTEND:20250918T053000Z
+DTSTAMP:20250908T104006Z
+UID:2s3jqeksqk6etjjdf6dun0l7hq@google.com
+CREATED:20250907T052244Z
+DESCRIPTION:<a target="_blank" href="https://mcusercontent.com/324d10642741
+ d4519d8bac935/files/ce34cd0d-69ca-a7a2-444c-5d6ad214c7b7/4._Property_Settle
+ ment_18_September_2025.pdf"><span><u><strong>Free Community Legal Informati
+ on Session: “Family Law and Property Settlement”</strong></u></span></a><sp
+ an>\, in <strong>Geraldton</strong>\, organised by Regional Alliance West (
+ RAW) at Lotteries House – Conference Room (1</span><sup>st</sup><span> Floo
+ r\, 114 Sanford Street). Free\, registration essential. Repeats on Thursday
+  19</span><sup>th</sup><span> June. </span>
+LAST-MODIFIED:20250907T052244Z
+LOCATION:114 Sanford St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Free Community Legal Information Session: “Family Law and Property 
+ Settlement”
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20260619T043000Z
+DTEND:20260619T053000Z
+DTSTAMP:20250908T104006Z
+UID:5099s6s6lk8i9b7m54l5cvhr29@google.com
+CREATED:20250907T052322Z
+DESCRIPTION:<a href="https://mcusercontent.com/324d10642741d4519d8bac935/fi
+ les/ce34cd0d-69ca-a7a2-444c-5d6ad214c7b7/4._Property_Settlement_18_Septembe
+ r_2025.pdf" target="_blank"><span><u><b>Free Community Legal Information Se
+ ssion: “Family Law and Property Settlement”</b></u></span></a><span>\, in <
+ b>Geraldton</b>\, organised by Regional Alliance West (RAW) at Lotteries Ho
+ use – Conference Room (1</span><sup>st</sup><span> Floor\, 114 Sanford Stre
+ et). Free\, registration essential. </span>
+LAST-MODIFIED:20250907T052322Z
+LOCATION:114 Sanford St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Free Community Legal Information Session: “Family Law and Property 
+ Settlement”
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250918T080000Z
+DTEND:20250918T090000Z
+DTSTAMP:20250908T104006Z
+UID:3tptegnaeokg7sk17ai38mq1jb@google.com
+CREATED:20250907T052509Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/files/789677aa-8101-f07b-eebf-70c1746395e6/Jambinu_Carniv
+ al_2025_Updated.pdf"><span><u><strong>Jambinu Football Carnival</strong></u
+ ></span></a><span>\, for young people who live anywhere in the <strong>Midw
+ est</strong> or <strong>Gascoyne</strong> Regions\, are in school years 7 –
+  10\, and identify as Aboriginal or Torres Strait Islander. Hosted by the S
+ tephen Michael Foundation in <strong>Geraldton</strong>\, at GBSC Sports Pa
+ rk (Eadon Clarke Oval\, Green Street\, Spalding). The program is</span>
+LAST-MODIFIED:20250907T052509Z
+LOCATION:Charles Eadon Clarke Sports Ground\, 30C Green St\, Spalding WA 65
+ 30\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY: Jambinu Football Carnival: Opening Ceremony 
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250919T000000Z
+DTEND:20250919T070000Z
+DTSTAMP:20250908T104006Z
+UID:67sk3sa8tuubrt3fmb1jm2lelu@google.com
+CREATED:20250907T052613Z
+DESCRIPTION:<br><a href="https://www.google.com/url?q=https://mcusercontent
+ .com/324d10642741d4519d8bac935/files/789677aa-8101-f07b-eebf-70c1746395e6/J
+ ambinu_Carnival_2025_Updated.pdf&amp\;sa=D&amp\;source=calendar&amp\;usd=2&
+ amp\;usg=AOvVaw0mH1nSyeYSu87YjXB0c7-z" target="_blank"><span><u><strong>Jam
+ binu Football Carnival</strong></u></span></a><span>\, for young people who
+  live anywhere in the <strong>Midwest</strong> or <strong>Gascoyne</strong>
+  Regions\, are in school years 7 – 10\, and identify as Aboriginal or Torre
+ s Strait Islander. Hosted by the Stephen Michael Foundation in <strong>Gera
+ ldton</strong>\, at GBSC Sports Park (Eadon Clarke Oval\, Green Street\, Sp
+ alding). The program is</span>
+LAST-MODIFIED:20250907T052613Z
+LOCATION:Charles Eadon Clarke Sports Ground\, 30C Green St\, Spalding WA 65
+ 30\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY: Jambinu Football Carnival: Main event 
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250919T100000Z
+DTEND:20250919T120000Z
+DTSTAMP:20250908T104006Z
+UID:1p52jlfuaqjnrv28f30nn22dk7@google.com
+CREATED:20250907T053424Z
+DESCRIPTION:<br><a href="https://desertblueconnect.org.au/gain-tools-for-be
+ tter-sleep-perenjori/" target="_blank"><span><u><b>Better Sleep Women's Soc
+ ial Group Session</b></u></span></a><span>\, in <b>Perenjori</b>\, giving t
+ ools for better sleep. Quality sleep is essential for overall health and we
+ llbeing\, supporting emotional balance\, helping the body repair and rechar
+ ge\, improving memory and focus\, and strengthening the immune system. Orga
+ nised by Desert Blue Connect\, at the RSL. All women welcome. Free\, regist
+ ration essential. </span><span> </span> <br> <br>To register call Naomi at 
+ 0437 768 183 or email <a href="mailto:naomif@desertblueconnect.org.au">naom
+ if@desertblueconnect.org.au</a>
+LAST-MODIFIED:20250907T053516Z
+LOCATION:116 Russell St\, Perenjori WA 6620\, Australia
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Better Sleep Women's Social Group Session
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250919T100000Z
+DTEND:20250919T120000Z
+DTSTAMP:20250908T104006Z
+UID:6qcocbnlgfuemlop86e9ukusob@google.com
+CREATED:20250907T053836Z
+DESCRIPTION:<br><span>Friday 19</span><sup>th</sup><span> September\, 6 – 8
+  pm\, </span><a target="_blank" href="https://www.facebook.com/share/p/16p5
+ CBpvFy/"><span><u><strong>Shark Bay Parenting Workshops</strong></u></span>
+ </a><span>\, in <strong>Denham</strong>. Arranged by Parenting Connection W
+ A\, and the Shark Bay P&amp\;C. Free\, spots limited\, registration essenti
+ al</span>
+LAST-MODIFIED:20250907T053836Z
+LOCATION:Shark Bay Bowling Club\, 14 Francis Rd\, Denham WA 6537\, Australi
+ a
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Shark Bay Parenting Workshops: Healthy Caring (Paint & Sip)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250921T010000Z
+DTEND:20250921T050000Z
+DTSTAMP:20250908T104006Z
+UID:1atscdhe9t9n3reqpvpvos93en@google.com
+CREATED:20250907T054152Z
+DESCRIPTION:<br><a target="_blank" href="https://events.humanitix.com/ocean
+ -heroes-geraldton-21st-september-2025"><span><u><strong>Ocean Heroes</stron
+ g></u></span></a><span> in <strong>Geraldton</strong>\, 1-on-1 surfing oppo
+ rtunity for children with autism\, at Geraldton Surf Life Saving Club (260 
+ Willcock Drive\, Mahomet’s Flats). Free\, registration essential to reserve
+  a 30-minute time slot for your child. The link also gives details of ongoi
+ ng Ocean Heroes private 1-on-1 sessions. The </span><a target="_blank" href
+ ="https://events.humanitix.com/ocean-heroes-geraldton-5th-october-2025"><sp
+ an><u>final session for 2025</u></span></a><span> will take place on Sunday
+  5</span><sup>th</sup><span> October. </span>
+LAST-MODIFIED:20250907T054152Z
+LOCATION:260 Willcock Dr\, Mahomets Flats WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Ocean Heroes
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250922
+DTEND;VALUE=DATE:20250923
+DTSTAMP:20250908T104006Z
+UID:61enp2higbtgp8jr8bmmehhtfh@google.com
+CREATED:20250907T054255Z
+DESCRIPTION:<br><span>closing date for </span><a target="_blank" href="http
+ s://www.childrensweekwa.org.au/grants/"><span><u><strong>Children's Week WA
+  Community Grants</strong></u></span></a><span>\, which are to encourage no
+ t for profits\, community organisations\, and local governments in Western 
+ Australia to celebrate Children’s Week (18</span><sup>th</sup><span> – 26</
+ span><sup>th</sup><span> October) – also see separate entry below at 18</sp
+ an><sup>th</sup><span> October. </span>
+LAST-MODIFIED:20250907T054255Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Children's Week WA Community Grants
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T010000Z
+DTEND:20250923T023000Z
+DTSTAMP:20250908T104006Z
+UID:23ikk2pc2f9mirgv08n9s5fooo@google.com
+CREATED:20250907T054424Z
+DESCRIPTION:<br><a target="_blank" href="https://www.wacrh.uwa.edu.au/uploa
+ ds/images/Events/VT%20FLYER%20_13%20May%20&amp\;%2023%20Sept%202025.pdf"><s
+ pan><u><strong>Vicarious Trauma: The cost of caring</strong></u></span></a>
+ <span>\, in <strong>Geraldton</strong>. For anyone interested in developing
+  their knowledge and skills in vicarious trauma (holding on to trauma). Typ
+ ically\, attendees are frontline human services workers – health workers\, 
+ education\, counsellors\, police\, rangers etc. Organised by Western Austra
+ lian Centre for Rural Health (WACRH)\, at their Centre (167 Fitzgerald Stre
+ et). Free\, places limited\, registration essential. </span>
+LAST-MODIFIED:20250907T054424Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Vicarious Trauma: The cost of caring
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T010000Z
+DTEND:20250923T040000Z
+DTSTAMP:20250908T104006Z
+UID:55hocsljv4ujfhc9fqlrbkb7ok@google.com
+CREATED:20250907T054630Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/files/7dba0142-736f-a005-d786-678f8092c258/Why_Early_Expe
+ riences_Matter_Geraldton_Workshop_Four_Flyer_September_2025.pdf"><span><u><
+ strong>"Why Early Experiences Matter" Workshop</strong></u></span></a><span
+ >\, an <strong>Online</strong> catch-up for those who couldn’t make the rec
+ ent in-person workshop in Geraldton. This is the fourth (and final) session
+  to reflect on Parent and Infant Mental Health in the Geraldton community. 
+ This time will further explore the importance of healthy foundational relat
+ ionships between babies and their parents in the first three years of life\
+ , focusing on how best to support families' wellbeing during this critical 
+ period. Suitable for multidisciplinary professionals who offer therapeutic 
+ interventions that support parents/caregivers and infants/young children\, 
+ spanning the early childhood\, family support\, child protection\, communit
+ y service\, medical\, and allied health sectors. Organised by <em>Pregnancy
+  to Parenthood</em> at Centacare (3 Maitland Street). Free\, </span><a targ
+ et="_blank" href="https://mcusercontent.com/324d10642741d4519d8bac935/files
+ /0cfef276-6702-a7ec-819f-8401537b15df/Early_Experiences_Matter_Workshop_4_I
+ nformation_Sheet_amp_Consent_Form.docx"><span><u>registration essential</u>
+ </span></a><span>.</span>
+LAST-MODIFIED:20250907T054630Z
+LOCATION:3 Maitland St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:"Why Early Experiences Matter" Workshop
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250923T013000Z
+DTEND:20250923T033000Z
+DTSTAMP:20250908T104006Z
+UID:5e3avd9r59jckt7fr83g6ab84i@google.com
+CREATED:20250907T054800Z
+DESCRIPTION:<br><a target="_blank" href="https://www.facebook.com/events/90
+ 5790118429382"><span><u><strong>Attention\, Regulation\, and Concentration<
+ /strong></u></span></a><span>\, in <strong>Rangeway</strong>\, for parents 
+ / caregivers of children age 5 and up. The workshop explores what factors i
+ mpact on attention\, regulation\, and concentration\; and provides strategi
+ es to support your child’s attention and regulation. Provided by Ngala Midw
+ est and Gascoyne\, at the Child and Parent Centre (13 Hovea Street). Creche
+  available. Free\, registration essential. Offered again on 16</span><sup>t
+ h</sup><span> December. </span>
+LAST-MODIFIED:20250907T054800Z
+LOCATION:13 Hovea St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Attention\, Regulation\, and Concentration
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251216T013000Z
+DTEND:20251216T033000Z
+DTSTAMP:20250908T104006Z
+UID:5e23ptjprrtvqe5avddsuj7e7b@google.com
+CREATED:20250907T054826Z
+DESCRIPTION:<br><a href="https://www.google.com/url?q=https://www.facebook.
+ com/events/905790118429382&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;u
+ sg=AOvVaw1XZYVmJcElJdrSEiLZwm5b" target="_blank"><span><u><strong>Attention
+ \, Regulation\, and Concentration</strong></u></span></a><span>\, in <stron
+ g>Rangeway</strong>\, for parents / caregivers of children age 5 and up. Th
+ e workshop explores what factors impact on attention\, regulation\, and con
+ centration\; and provides strategies to support your child’s attention and 
+ regulation. Provided by Ngala Midwest and Gascoyne\, at the Child and Paren
+ t Centre (13 Hovea Street). Creche available. Free\, registration essential
+ . Offered again on 16</span><sup>th</sup><span> December. </span>
+LAST-MODIFIED:20250907T054826Z
+LOCATION:13 Hovea St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Attention\, Regulation\, and Concentration
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250924T013000Z
+DTEND:20250924T033000Z
+DTSTAMP:20250908T104006Z
+UID:09e0tdttfon6fcugvfm5jt9l8e@google.com
+CREATED:20250907T054930Z
+DESCRIPTION:<br><a target="_blank" href="https://www.facebook.com/events/38
+ 83965825184641"><span><u><strong>Let's Talk Happy Mealtimes</strong></u></s
+ pan></a><span>\, in <strong>Geraldton</strong>. This workshop gives parents
+  will an understanding of what ‘normal’ feeding\, mealtimes and eating beha
+ viours might look like\; Diet and nutritional requirements for your child\;
+  Troubleshooting difficult mealtimes\; and Where you can seek help if thing
+ s start to go wrong. Provided by Ngala Midwest\, at the Child &amp\; Parent
+  Centre (13 Hovea Street\, Rangeway)\, with crèche available. Free\, regist
+ ration essential. (Future sessions: Tuesday 9</span><sup>th</sup><span> Dec
+ ember) </span>
+LAST-MODIFIED:20250907T054930Z
+LOCATION:13 Hovea St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Let's Talk Happy Mealtimes
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251209T013000Z
+DTEND:20251209T033000Z
+DTSTAMP:20250908T104006Z
+UID:78gkogegvt8b88kjvudciig2do@google.com
+CREATED:20250907T054951Z
+DESCRIPTION:<a href="https://www.facebook.com/events/3883965825184641" targ
+ et="_blank"><span><u><b>Let's Talk Happy Mealtimes</b></u></span></a><span>
+ \, in <b>Geraldton</b>. This workshop gives parents will an understanding o
+ f what ‘normal’ feeding\, mealtimes and eating behaviours might look like\;
+  Diet and nutritional requirements for your child\; Troubleshooting difficu
+ lt mealtimes\; and Where you can seek help if things start to go wrong. Pro
+ vided by Ngala Midwest\, at the Child &amp\; Parent Centre (13 Hovea Street
+ \, Rangeway)\, with crèche available. Free\, registration essential. </span
+ >
+LAST-MODIFIED:20250907T054952Z
+LOCATION:13 Hovea St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Let's Talk Happy Mealtimes
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250926T100000Z
+DTEND:20250926T123000Z
+DTSTAMP:20250908T104006Z
+UID:7kbnec3gje3530mta3oa6t6c5f@google.com
+CREATED:20250907T055117Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/images/756c410c-8fe4-3e95-869c-c37b6de1ad44.jpg"><span><u
+ ><strong>Dance Days Disco</strong></u></span></a><span>\, in <strong>Gerald
+ ton</strong>\, for people aged 18 and over living with a disability. This m
+ onth: Disco’s Got Talent Show\, with prizes. At the QEII Community Centre (
+ 88 Durlacher Street). Cost $5. Food and soft drink for sale. All welcome. <
+ /span>
+LAST-MODIFIED:20250907T055118Z
+LOCATION:88 Durlacher St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Dance Days Disco
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;VALUE=DATE:20250929
+DTEND;VALUE=DATE:20250930
+DTSTAMP:20250908T104006Z
+UID:61ochajqgbhrv9bm4muvasl8cv@google.com
+CREATED:20250907T055218Z
+DESCRIPTION:<br><a target="_blank" href="https://www.wacrh.uwa.edu.au/uploa
+ ds/images/Events/World%20Heart%20Day%202025_Movement%20challenge.pdf"><span
+ ><u><strong>World Heart Day "Move It Move It Challenge"</strong></u></span>
+ </a><span>. To celebrate 25 years of </span><a target="_blank" href="https:
+ //world-heart-federation.org/world-heart-day/"><span><u>World Heart Day</u>
+ </span></a><span> (a global initiative each year on 29</span><sup>th</sup><
+ span> September raising awareness of cardiovascular disease and its impact)
+ \, the WA Centre for Rural Health (WACRH)\, invites everyone to join their 
+ </span><a target="_blank" href="https://www.wacrh.uwa.edu.au/uploads/images
+ /Events/World%20Heart%20Day%202025_Movement%20challenge.pdf"><span><u>Move 
+ It Move It Challenge</u></span></a><span>\, by challenging yourself to 25 m
+ inutes of movement every day throughout September. Their </span><a target="
+ _blank" href="https://www.wacrh.uwa.edu.au/uploads/images/Events/World%20He
+ art%20Day%202025_Movement%20challenge.pdf"><span><u>downloadable calendar</
+ u></span></a><span> has a different suggestion for each day. </span>
+LAST-MODIFIED:20250907T055218Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:World Heart Day "Move It Move It Challenge"
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251002T063000Z
+DTEND:20251002T080000Z
+DTSTAMP:20250908T104006Z
+UID:022hpp053tmrukkgjf9dbdgotg@google.com
+CREATED:20250907T055406Z
+DESCRIPTION:<br><span>Thursday 2</span><sup>nd</sup><span> October\, 2:30 –
+  4 pm (and other dates)\, </span><a target="_blank" href="https://www.youth
+ .gov.au/office-youth/get-involved"><span><u><strong>National Youth Survey a
+ nd Consultation</strong></u></span></a><span>\, happening <strong>Online</s
+ trong>. The National Youth Survey by the Australian Government on what issu
+ es matter most to young people is open now for anyone aged 12 to 25. The Go
+ vernment is also conducting Youth Consultations covering issues such as phy
+ sical and mental health\, cost of living\, housing\, and education:</span><
+ span> <br></span><span># </span><a target="_blank" href="https://submit.des
+ e.gov.au/jfe/form/SV_b2ESGZLFDrLSvR4"><span><u><strong>National Youth Surve
+ y</strong></u></span></a><span> <br></span><span># Thursday 2</span><sup>nd
+ </sup><span> October\, 2:30 – 4 pm\, </span><a target="_blank" href="https:
+ //events.humanitix.com/2025-national-youth-consultations"><span><u><strong>
+ National Youth Consultation</strong></u></span></a><span> <br></span><span>
+ # Tuesday 14</span><sup>th</sup><span> October\, 1:30 – 3 pm\, </span><a ta
+ rget="_blank" href="https://events.humanitix.com/2025-national-youth-consul
+ tations"><span><u><strong>National Youth Consultation</strong></u></span></
+ a><span> <br></span><span># Thursday 16</span><sup>th</sup><span> October\,
+  2 – 3:30 pm\, </span><a target="_blank" href="https://events.humanitix.com
+ /2025-national-youth-consultations"><span><u><strong>National Youth Consult
+ ation</strong></u></span></a><span> </span>
+LAST-MODIFIED:20250907T055406Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:National Youth Survey and Consultation
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251014T053000Z
+DTEND:20251014T070000Z
+DTSTAMP:20250908T104006Z
+UID:566cc5k31j72hplcqmf1cj9npc@google.com
+CREATED:20250907T055526Z
+DESCRIPTION:<a href="https://www.youth.gov.au/office-youth/get-involved" ta
+ rget="_blank"><span><u><b>National Youth Survey and Consultation</b></u></s
+ pan></a><span>\, happening <b>Online</b>. The National Youth Survey by the 
+ Australian Government on what issues matter most to young people is open no
+ w for anyone aged 12 to 25. The Government is also conducting Youth Consult
+ ations covering issues such as physical and mental health\, cost of living\
+ , housing\, and education:</span><span> </span><span><br></span><span># Tue
+ sday 14</span><sup>th</sup><span> October\, 1:30 – 3 pm\, </span><a href="h
+ ttps://events.humanitix.com/2025-national-youth-consultations" target="_bla
+ nk"><span><u><b>National Youth Consultation</b></u></span></a><span> <br></
+ span><span># Thursday 16</span><sup>th</sup><span> October\, 2 – 3:30 pm\, 
+ </span><a href="https://events.humanitix.com/2025-national-youth-consultati
+ ons" target="_blank"><span><u><b>National Youth Consultation</b></u></span>
+ </a><span> </span>
+LAST-MODIFIED:20250907T055526Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:National Youth Survey and Consultation
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251016T060000Z
+DTEND:20251016T073000Z
+DTSTAMP:20250908T104006Z
+UID:5rejgljfa57mjqcbte4jufa4nc@google.com
+CREATED:20250907T055543Z
+DESCRIPTION:<a href="https://www.youth.gov.au/office-youth/get-involved" ta
+ rget="_blank"><span><u><b>National Youth Survey and Consultation</b></u></s
+ pan></a><span>\, happening <b>Online</b>. The National Youth Survey by the 
+ Australian Government on what issues matter most to young people is open no
+ w for anyone aged 12 to 25. The Government is also conducting Youth Consult
+ ations covering issues such as physical and mental health\, cost of living\
+ , housing\, and education:</span><span> </span><span></span><span><br></spa
+ n><span># Thursday 16</span><sup>th</sup><span> October\, 2 – 3:30 pm\, </s
+ pan><a href="https://events.humanitix.com/2025-national-youth-consultations
+ " target="_blank"><span><u><b>National Youth Consultation</b></u></span></a
+ ><span> </span>
+LAST-MODIFIED:20250907T055543Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:National Youth Survey and Consultation
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250902T093000
+DTEND;TZID=Australia/Perth:20250902T170000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251004T155959Z;BYDAY=FR,TH,WE,TU
+DTSTAMP:20250908T104006Z
+UID:151bmfla7i0g8eboq8v76osd8e@google.com
+CREATED:20250907T060409Z
+DESCRIPTION:<br><span>until Saturday 4</span><sup>th</sup><span> October\, 
+ </span><a target="_blank" href="https://www.carnarvon.wa.gov.au/events/radi
+ cal-futures-solid-ground/1063"><span><u><strong>Radical Futures: SOLID GROU
+ ND Exhibition</strong></u></span></a><span>\, in <strong>Carnarvon</strong>
+ . Inspired by the iconic song 'Solid Rock' by Goanna\, this exhibition of 1
+ 5 talented artists from Carnarvon\, Exmouth\, and Shark Bay\, as part of We
+ stern Australia's Regional Arts Triennial 3. The exhibition explores bold a
+ nd meaningful questions: What’s your dream for our region? How can we give 
+ back? How do we care for ourselves\, our community\, and our environment? A
+ t the Carnarvon Library &amp\; Art Gallery (18 Egan Street). </span>
+LAST-MODIFIED:20250907T060559Z
+LOCATION:Carnarvon Library & Gallery\, 18 Egan St\, Carnarvon WA 6701\, Aus
+ tralia
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Radical Futures: SOLID GROUND Exhibition\, in Carnarvon
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250806T093000
+DTEND;TZID=Australia/Perth:20250806T170000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251003T155959Z;BYDAY=WE,TH,FR,TU
+DTSTAMP:20250908T104006Z
+UID:2g6id1mom87rml92s9ls08f38o@google.com
+CREATED:20250907T055836Z
+DESCRIPTION:<br><span>until Friday 3</span><sup>rd</sup><span> October\, </
+ span><a target="_blank" href="https://www.carnarvon.wa.gov.au/events/elemen
+ ts-unknown-by-stu-mcmillan/1083"><span><u><strong>Elements Unknown Exhibiti
+ on</strong></u></span></a><span> in <strong>Carnarvon</strong>. An evolving
+  exhibition by artist Stu McMillan\, looking at ever changing eco systems –
+  the shapes\, the colour\, the textures that nature creates. At the Carnarv
+ on Library &amp\; Art Gallery (18 Egan Street). Free during opening hours. 
+ </span><br><p><br></p><br>                <span></span>            <p><br><
+ /p>
+LAST-MODIFIED:20250907T060644Z
+LOCATION:Carnarvon Library & Gallery\, 18 Egan St\, Carnarvon WA 6701\, Aus
+ tralia
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Elements Unknown Exhibition in Carnarvon
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251008T020000Z
+DTEND:20251008T040000Z
+DTSTAMP:20250908T104006Z
+UID:5307k4e6uljn758m0tg4bulh21@google.com
+CREATED:20250907T060851Z
+DESCRIPTION:<br><a target="_blank" href="https://events.humanitix.com/ackno
+ wledge-this-how-to-give-an-authentic-acknowledgement-of-country-2025"><span
+ ><u><strong>Acknowledge This! How to give an authentic Acknowledgement of C
+ ountry</strong></u></span></a><span>\, an interactive <strong>online </stro
+ ng>learning session. Want to ditch the script and make your Acknowledgement
+  of Country less tokenistic and more authentic? Various prices\, registrati
+ on essential. (Next course\, Tuesday 21</span><sup>st</sup><span> October\,
+  12 – 2 pm) </span>
+LAST-MODIFIED:20250907T060851Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Acknowledge This! How to give an authentic Acknowledgement of Count
+ ry
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251010T023000Z
+DTEND:20251010T040000Z
+DTSTAMP:20250908T104006Z
+UID:280lfd3ir497hferh5pkdq12gi@google.com
+CREATED:20250907T061008Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/images/b8ec4010-e9ba-4d46-fd7b-6b898361dde2.png"><span><u
+ ><strong>Transition to Work Big Breakfast</strong></u></span></a><span>\, i
+ n <strong>Geraldton</strong>\, showcasing youth employment services. On the
+  Foreshore\, near the Rubik’s Cube. Organised by Real Futures\, who offer T
+ ransition to Work to help young people to find work or get the skills they 
+ need to chase that dream job. The Big Breakfast provides an opportunity to 
+ meet the Real Futures Team and learn more about their supports. </span><spa
+ n></span>
+LAST-MODIFIED:20250907T061008Z
+LOCATION:Geraldton Foreshore\, Foreshore Dr\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Transition to Work Big Breakfast
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251016T010000Z
+DTEND:20251016T030000Z
+DTSTAMP:20250908T104006Z
+UID:6he9ujjp3m84seuapgek1tcu72@google.com
+CREATED:20250907T061207Z
+DESCRIPTION:<br><a target="_blank" href="https://www.wacrh.uwa.edu.au/uploa
+ ds/images/Events/SOAD%20Flyer_16Oct25.pdf"><span><u><strong>Speaking Out Ag
+ ainst Disrespect</strong></u></span></a><span>\, in <strong>Geraldton</stro
+ ng>. Training in Respectful Relationships\, as part of the Geraldton Commun
+ ity\, Respect\, and Equality (CRE) Plan. The focus is on respect in the wor
+ kplace\, but the techniques will be useful in other aspects of life. Organi
+ sed by Western Australian Centre for Rural Health (WACRH)\, at their Centre
+  (167 Fitzgerald Street). Free\, places limited\, registration essential. <
+ /span><br><p><br></p>
+LAST-MODIFIED:20250907T061301Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:1
+STATUS:CONFIRMED
+SUMMARY:Speaking Out Against Disrespect
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251021T010000Z
+DTEND:20251021T033000Z
+DTSTAMP:20250908T104006Z
+UID:3ovg2s9ddumq7h7ha1qmnpcv59@google.com
+CREATED:20250907T061551Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/images/c3116ad0-ebef-c56c-e954-76745de4a04a.png"><span><u
+ ><strong>Family Fun Day</strong></u></span></a><span>\, in <strong>Geraldto
+ n</strong>\, a morning of fun activities\, free for all families and their 
+ children. On the lawn at the Museum of Geraldton (1 Museum Place). Organise
+ d by the Midwest Early Years Network (MEYN). If you would like to run an ac
+ tivity as part of the event\, please contact the Network. </span><br><br><b
+ r><span>Saturday 18th – Sunday 26</span><sup>th</sup><span> October\, </spa
+ n><a target="_blank" href="https://www.childrensweekwa.org.au/"><span><u><s
+ trong>National Children's Week</strong></u></span></a><span>\, with the the
+ me “Everyone should know about children’s rights”.</span><br><br><span>unti
+ l Monday 22</span><sup>nd</sup><span> September\, </span><a target="_blank"
+  href="https://www.childrensweekwa.org.au/grants/"><span><u><strong>there w
+ ill be Children's Week WA Community Grants</strong></u></span></a><span>\, 
+ to encourage not for profits\, community organisations\, and local governme
+ nts in Western Australia to celebrate Children’s Week.</span><span> </span>
+ <span> </span>
+LAST-MODIFIED:20250907T061551Z
+LOCATION:Museum of Geraldton\, 2 Museum Pl\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:National Children's Week: Family Fun Day
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251024T093000Z
+DTEND:20251024T113000Z
+DTSTAMP:20250908T104006Z
+UID:0dl0ad6nhonniam7iqrqji7kk5@google.com
+CREATED:20250907T061735Z
+DESCRIPTION:<br><span>Opening Night for </span><a target="_blank" href="htt
+ ps://www.carnarvon.wa.gov.au/events/exquisite-bodies/1064"><span><u><strong
+ >Exquisite Bodies Exhibition</strong></u></span></a><span>\, in <strong>Car
+ narvon</strong>\, a multi-sensory participatory exhibition for people of al
+ l ages and abilities\, inviting them to create large figurative sculptures 
+ that morph and change in surprising ways. This partnership between the Carn
+ arvon Art Gallery and the Art Gallery of WA\, is at the Carnarvon Library a
+ nd Art Gallery (18 Egan Street). The exhibition then continues until Februa
+ ry 2026. </span>
+LAST-MODIFIED:20250907T061735Z
+LOCATION:Carnarvon Library & Gallery\, 18 Egan St\, Carnarvon WA 6701\, Aus
+ tralia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Opening Night: Exquisite Bodies Exhibition in Carnarvon
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251028T043000Z
+DTEND:20251028T070000Z
+DTSTAMP:20250908T104006Z
+UID:0eflf3lg7qel4jar61pv5d670v@google.com
+CREATED:20250907T061912Z
+DESCRIPTION:<br><span><strong>Suicide Prevention Workshops for Primary Care
+  Support Staff</strong>\, in <strong>Carnarvon</strong> and <strong>Geraldt
+ on</strong>. Suicide Prevention Workshops for frontline staff at General Pr
+ actices and Allied Health Services. The sessions are designed to help staff
+  to develop effective triage strategies and protocols to meet the needs of 
+ their health organisation. Arranged by WA Primary Health Alliance (WAPHA) a
+ nd delivered by Wesley Life Force. Free\, registration essential\, and fini
+ shes one week prior.</span><span> <br></span><span># Tuesday 28</span><sup>
+ th</sup><span> October\, 12:30 – 3 pm\, </span><a target="_blank" href="htt
+ ps://www.eventbrite.com.au/e/wesley-lifeforce-suicide-prevention-primary-ca
+ re-support-staff-workshop-tickets-1608508144159"><span><u><strong>Carnarvon
+ </strong></u></span></a><span> <br></span><span># Wednesday 29</span><sup>t
+ h</sup><span> October\, 5:30 – 8 pm\, </span><a target="_blank" href="https
+ ://www.eventbrite.com.au/e/wesley-lifeforce-suicide-prevention-primary-care
+ -support-staff-workshop-tickets-1629310865659"><span><u><strong>Geraldton</
+ strong></u></span></a><span> <br></span><span># Thursday 30</span><sup>th</
+ sup><span> October\, 1 – 3:30 pm\, </span><a target="_blank" href="https://
+ www.eventbrite.com.au/e/wesley-lifeforce-suicide-prevention-primary-care-su
+ pport-staff-workshop-tickets-1629312199649"><span><u><strong>Geraldton</str
+ ong></u></span></a><span> </span>
+LAST-MODIFIED:20250907T061913Z
+LOCATION:22 Cleaver St\, Carnarvon WA 6701\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Suicide Prevention Workshops for Primary Care Support Staff
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251029T093000Z
+DTEND:20251029T120000Z
+DTSTAMP:20250908T104006Z
+UID:1eq2lk6lhhmv72jc9ofblao61p@google.com
+CREATED:20250907T062005Z
+DESCRIPTION:<br><span><strong>Suicide Prevention Workshops for Primary Care
+  Support Staff</strong>\, in <strong>Carnarvon</strong> and <strong>Geraldt
+ on</strong>. Suicide Prevention Workshops for frontline staff at General Pr
+ actices and Allied Health Services. The sessions are designed to help staff
+  to develop effective triage strategies and protocols to meet the needs of 
+ their health organisation. Arranged by WA Primary Health Alliance (WAPHA) a
+ nd delivered by Wesley Life Force. Free\, registration essential\, and fini
+ shes one week prior.</span><span> <br></span><span># Tuesday 28</span><sup>
+ th</sup><span> October\, 12:30 – 3 pm\, </span><a href="https://www.google.
+ com/url?q=https://www.eventbrite.com.au/e/wesley-lifeforce-suicide-preventi
+ on-primary-care-support-staff-workshop-tickets-1608508144159&amp\;sa=D&amp\
+ ;source=calendar&amp\;usd=2&amp\;usg=AOvVaw3Vgg_HJjOoSwy0RFcv1vl8" target="
+ _blank"><span><u><strong>Carnarvon</strong></u></span></a><span> <br></span
+ ><span># Wednesday 29</span><sup>th</sup><span> October\, 5:30 – 8 pm\, </s
+ pan><a href="https://www.google.com/url?q=https://www.eventbrite.com.au/e/w
+ esley-lifeforce-suicide-prevention-primary-care-support-staff-workshop-tick
+ ets-1629310865659&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw
+ 11TWOywhodljmJzQ4lukzf" target="_blank"><span><u><strong>Geraldton</strong>
+ </u></span></a><span> <br></span><span># Thursday 30</span><sup>th</sup><sp
+ an> October\, 1 – 3:30 pm\, </span><a href="https://www.google.com/url?q=ht
+ tps://www.eventbrite.com.au/e/wesley-lifeforce-suicide-prevention-primary-c
+ are-support-staff-workshop-tickets-1629312199649&amp\;sa=D&amp\;source=cale
+ ndar&amp\;usd=2&amp\;usg=AOvVaw1OOtQuGeCCh0vB5U_zT0bB" target="_blank"><spa
+ n><u><strong>Geraldton</strong></u></span></a><span> </span>
+LAST-MODIFIED:20250907T062005Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Suicide Prevention Workshops for Primary Care Support Staff
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251030T050000Z
+DTEND:20251030T073000Z
+DTSTAMP:20250908T104006Z
+UID:52co002vd6k4rl48gscpnvbt77@google.com
+CREATED:20250907T062035Z
+DESCRIPTION:<br><span><strong>Suicide Prevention Workshops for Primary Care
+  Support Staff</strong>\, in <strong>Carnarvon</strong> and <strong>Geraldt
+ on</strong>. Suicide Prevention Workshops for frontline staff at General Pr
+ actices and Allied Health Services. The sessions are designed to help staff
+  to develop effective triage strategies and protocols to meet the needs of 
+ their health organisation. Arranged by WA Primary Health Alliance (WAPHA) a
+ nd delivered by Wesley Life Force. Free\, registration essential\, and fini
+ shes one week prior.</span><span> <br></span><span># Tuesday 28</span><sup>
+ th</sup><span> October\, 12:30 – 3 pm\, </span><a href="https://www.google.
+ com/url?q=https://www.eventbrite.com.au/e/wesley-lifeforce-suicide-preventi
+ on-primary-care-support-staff-workshop-tickets-1608508144159&amp\;sa=D&amp\
+ ;source=calendar&amp\;usd=2&amp\;usg=AOvVaw3Vgg_HJjOoSwy0RFcv1vl8" target="
+ _blank"><span><u><strong>Carnarvon</strong></u></span></a><span> <br></span
+ ><span># Wednesday 29</span><sup>th</sup><span> October\, 5:30 – 8 pm\, </s
+ pan><a href="https://www.google.com/url?q=https://www.eventbrite.com.au/e/w
+ esley-lifeforce-suicide-prevention-primary-care-support-staff-workshop-tick
+ ets-1629310865659&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw
+ 11TWOywhodljmJzQ4lukzf" target="_blank"><span><u><strong>Geraldton</strong>
+ </u></span></a><span> <br></span><span># Thursday 30</span><sup>th</sup><sp
+ an> October\, 1 – 3:30 pm\, </span><a href="https://www.google.com/url?q=ht
+ tps://www.eventbrite.com.au/e/wesley-lifeforce-suicide-prevention-primary-c
+ are-support-staff-workshop-tickets-1629312199649&amp\;sa=D&amp\;source=cale
+ ndar&amp\;usd=2&amp\;usg=AOvVaw1OOtQuGeCCh0vB5U_zT0bB" target="_blank"><spa
+ n><u><strong>Geraldton</strong></u></span></a><span> </span>
+LAST-MODIFIED:20250907T062036Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Suicide Prevention Workshops for Primary Care Support Staff
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251031T093000Z
+DTEND:20251031T113000Z
+DTSTAMP:20250908T104006Z
+UID:5o0a47oqeef14m1hg4fucms7m7@google.com
+CREATED:20250907T062151Z
+DESCRIPTION:<br><span>Opening Night for </span><a target="_blank" href="htt
+ ps://www.carnarvon.wa.gov.au/events/jimmy-nguyen-nook-exhibition/1065"><spa
+ n><u><strong>Jimmy Nguyen Nook Exhibition</strong></u></span></a><span>\, i
+ n <strong>Carnarvon</strong>\, encouraging attendees to dress up. At the Ca
+ rnarvon Library and Art Gallery (18 Egan Street). The exhibition then conti
+ nues until Saturday 6</span><sup>th</sup><span>December. </span>
+LAST-MODIFIED:20250907T062151Z
+LOCATION:Carnarvon Library & Gallery\, 18 Egan St\, Carnarvon WA 6701\, Aus
+ tralia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Opening Night for Jimmy Nguyen Nook Exhibition\, in Carnarvon
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250825T090000
+DTEND;TZID=Australia/Perth:20250825T160000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251102T155959Z;BYDAY=MO,TU,TH,FR
+DTSTAMP:20250908T104006Z
+UID:0huqj5iun5ooouvgopanboqkmn@google.com
+CREATED:20250907T062546Z
+DESCRIPTION:<br><br><span>until Sunday 2</span><sup>nd</sup><span> November
+ \, </span><a target="_blank" href="https://www.facebook.com/share/14MFZM7LR
+ Mn/"><span><u><strong>Genesis 2025 | Spiders of Paradise</strong></u></span
+ ></a><span>\, in <strong>Geraldton</strong>. Two exhibitions in one – Genes
+ is 2025 is the Midwest Survey of Secondary Student Art\; and Spiders of Par
+ adise is by Maria Fernanda Cardoso\, who is internationally renowned for us
+ ing unconventional and organic materials to consider nature and its links t
+ o culture and science. At the Geraldton Regional Art Gallery (24 Chapman Ro
+ ad). Free\, during opening hours. </span>
+LAST-MODIFIED:20250907T062547Z
+LOCATION:24 Chapman Rd\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Genesis 2025 | Spiders of Paradise exhibitions in Geraldton
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251104T010000Z
+DTEND:20251104T043000Z
+DTSTAMP:20250908T104006Z
+UID:700sukgp77ulocg9ksrhdd232a@google.com
+CREATED:20250907T062843Z
+DESCRIPTION:<br><a target="_blank" href="https://www.wacrh.uwa.edu.au/uploa
+ ds/images/Events/UABDT%20Flyer_4nov2025.pdf"><span><u><strong>Understanding
+  Aggressive Behaviour &amp\; De-escalation Techniques</strong></u></span></
+ a><span>\, in <strong>Geraldton</strong>. An interactive training session t
+ hat will help you understand why people react the way they do and what you 
+ can do about it. Organised by Western Australian Centre for Rural Health (W
+ ACRH)\, at their Centre (167 Fitzgerald Street). $100\, places limited\, re
+ gistration essential. </span>
+LAST-MODIFIED:20250907T062844Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Understanding Aggressive Behaviour & De-escalation Techniques
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251112T090000
+DTEND;TZID=Australia/Perth:20251112T100000
+RRULE:FREQ=DAILY;COUNT=2
+DTSTAMP:20250908T104006Z
+UID:5g4diu57jl9u04ske695qc8si7@google.com
+CREATED:20250907T063116Z
+DESCRIPTION:<br><span> </span><br><a target="_blank" href="https://mcuserco
+ ntent.com/324d10642741d4519d8bac935/files/14dd60a3-7da9-10f0-99c9-49970df1b
+ 089/GK_flyer_Exmouth_November_12_13.docx.doc"><span><u><strong>Exmouth</str
+ ong></u></span></a><span>\, Wednesday 12</span><sup>th</sup><span> and Thur
+ sday 13</span><sup>th</sup><span> November</span><span> </span><br><span> <
+ /span><br><span><strong>Gatekeeper Suicide Prevention Training</strong>\, a
+ cross <strong>Midwest</strong> and<strong> Gascoyne</strong>. This intense 
+ and demanding two-day workshop is designed for professionals and paraprofes
+ sionals in the human services (e.g. nurses\, teachers\, police officers\, p
+ rison officers\, support workers\, counsellors etc.) whose role bring them 
+ into regular contact with people at risk of suicide (clients / patients / s
+ tudents). Trainings are arranged by WA Country Health Service (WACHS) – Mid
+ west Mental Health &amp\; Community Alcohol Drug Service. Free\, registrati
+ on essential:</span><span> </span>
+LAST-MODIFIED:20250907T063116Z
+LOCATION:Exmouth WA 6707\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Exmouth: Gatekeeper Suicide Prevention Training
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251124T090000
+DTEND;TZID=Australia/Perth:20251124T100000
+RRULE:FREQ=DAILY;COUNT=2
+DTSTAMP:20250908T104006Z
+UID:044l931l9bdaait46occ2trsop@google.com
+CREATED:20250907T063205Z
+DESCRIPTION:<span> </span><a target="_blank" href="https://mcusercontent.co
+ m/324d10642741d4519d8bac935/files/299ef940-4cbf-bbef-5a9e-974ec704cb53/GK_f
+ lyer_Geraldton_November_24_25.docx.doc"><span><u><strong>Geraldton</strong>
+ </u></span></a><span>\, Monday 24</span><sup>th</sup><span> and Tuesday 25<
+ /span><sup>th</sup><span> November </span><br><span> </span><br><span><b>Ga
+ tekeeper Suicide Prevention Training</b>\, across <b>Midwest</b> and<b> Gas
+ coyne</b>. This intense and demanding two-day workshop is designed for prof
+ essionals and paraprofessionals in the human services (e.g. nurses\, teache
+ rs\, police officers\, prison officers\, support workers\, counsellors etc.
+ ) whose role bring them into regular contact with people at risk of suicide
+  (clients / patients / students). Trainings are arranged by WA Country Heal
+ th Service (WACHS) – Midwest Mental Health &amp\; Community Alcohol Drug Se
+ rvice. Free\, registration essential</span>
+LAST-MODIFIED:20250907T063205Z
+LOCATION:Geraldton WA\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Geraldton: Gatekeeper Suicide Prevention Training
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251113T010000Z
+DTEND:20251113T043000Z
+DTSTAMP:20250908T104006Z
+UID:5347u6v55qp50hfv8b10j7um9n@google.com
+CREATED:20250907T063354Z
+DESCRIPTION:<br> <a target="_blank" href="https://www.wacrh.uwa.edu.au/uplo
+ ads/images/Stress%20Management%20Flyer_13Nov25.pdf"><span><u><strong>Stress
+  Management &amp\; Burn Out Prevention</strong></u></span></a><span>\, in <
+ strong>Geraldton</strong>. An interactive training session that will help y
+ ou develop an awareness of stress and its effects on performance in the wor
+ kplace\, as well as on a personal level. Organised by Western Australian Ce
+ ntre for Rural Health (WACRH)\, at their Centre (167 Fitzgerald Street). $6
+ 5\, places limited\, registration essential. </span>
+LAST-MODIFIED:20250907T063354Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Stress Management & Burn Out Prevention
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251122T100000Z
+DTEND:20251122T133000Z
+DTSTAMP:20250908T104006Z
+UID:4629rv664pqr3oq5imtn3n367m@google.com
+CREATED:20250907T063541Z
+DESCRIPTION:<br><span>Opening Night for </span><a target="_blank" href="htt
+ ps://events.humanitix.com/mid-west-art-prize-2025-artwork-entries"><span><u
+ ><strong>Midwest Art Prize 2025</strong></u></span></a><span>\, which offer
+ s awards and an acquisitive prize. Exhibiting until 27</span><sup>th</sup><
+ span> January 2026. Tickets released 26</span><sup>th</sup><span> September
+ .</span><span> </span><span></span>
+LAST-MODIFIED:20250907T063541Z
+LOCATION:Geraldton Regional Art Gallery\, 24 Chapman Rd\, Geraldton WA 6530
+ \, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Opening Night for Midwest Art Prize 2025
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251128T010000Z
+DTEND:20251128T030000Z
+DTSTAMP:20250908T104006Z
+UID:1220pjiac60ffjhdq26agehms8@google.com
+CREATED:20250907T063941Z
+DESCRIPTION:<br><span>Tuesday 25</span><sup>th</sup><span> November – Wedne
+ sday 10</span><sup>th</sup><span> December\, </span><a target="_blank" href
+ ="https://www.wa.gov.au/organisation/department-of-communities/16-days-wa">
+ <span><u><strong>16 Days in WA</strong></u></span></a><span>\, running from
+  Tuesday 25</span><sup>th</sup><span> November (International Day for the E
+ limination of Violence against Women) until Wednesday 10</span><sup>th</sup
+ ><span> December (Human Rights Day)\, takes its inspiration from the global
+  </span><a target="_blank" href="https://www.unwomen.org/en/what-we-do/endi
+ ng-violence-against-women/take-action/16-days-of-activism"><span><u>16 Days
+  of Activism against Gender-Based Violence</u></span></a><span>. These 16 d
+ ays\, with the theme for 2025 of “Stopping Family and Domestic Violence: Pl
+ ay your part”\, are an opportunity for individuals and organisations to sho
+ w support for ending violence against women\, including family\, domestic a
+ nd sexual violence. Opportunities include:</span><br><br><span># Friday 28<
+ /span><sup>th</sup><span> November\, 9 – 11 am\, <strong>Annual Walk Agains
+ t Violence event (WAVe)</strong>\, in <strong>Geraldton</strong>. Details t
+ o come. Organised by Desert Blue Connect. All welcome.</span><span> <br></s
+ pan><span># Wednesday 3</span><sup>rd</sup><span> December\, 1 – 3 pm\, </s
+ pan><a target="_blank" href="https://mcusercontent.com/324d10642741d4519d8b
+ ac935/files/24aa3136-9510-e54e-2ccd-00d8fbdbe8f9/Flyer_2_hour_DV_aware_MRAC
+ .pdf"><span><u><strong>2-Hour DV-aware Workshop</strong></u></span></a><spa
+ n>\, in <strong>Geraldton</strong>\, will explain what domestic and family 
+ violence is\; how to Recognise the Signs\; how to Respond Safely\; and Opti
+ ons for Referral. Organised by DV-Alert\, and delivered by Lifeline\, at Mu
+ rchison Region Aboriginal Corporation (MRAC\, 25 Crawford Street). Free\, o
+ pen to anyone\, </span><a target="_blank" href="https://www.dvalert.org.au/
+ enrolment-listings/cselif07995"><span><u>Registration essential</u></span><
+ /a><span>.</span><span> <br></span><span># Thursday 4</span><sup>th</sup><s
+ pan> and Friday 5</span><sup>th</sup><span> December\, 9 am – 5 pm\, </span
+ ><a target="_blank" href="https://mcusercontent.com/324d10642741d4519d8bac9
+ 35/files/d9d1ad9a-fb93-c647-90bf-7b61b5e2169d/Flyer_2_day_First_Nations_RA3
+ _5_MRAC.pdf"><span><u><strong>DV-alert 2-Day First Nations Re-engagement Wo
+ rkshop</strong></u></span></a><span>\, in <strong>Geraldton</strong>\, to l
+ earn how to recognise the signs of domestic and family violence\, respond c
+ onfidently\, and refer appropriately to support services relevant to Aborig
+ inal and Torres Strait Islander communities. This is for frontline workers.
+  Organised by DV-Alert and delivered by Lifeline at Murchison Region Aborig
+ inal Corporation (MRAC\, 25 Crawford Street). Free\, </span><a target="_bla
+ nk" href="https://www.dvalert.org.au/enrolment-listings/cselif08001"><span>
+ <u>Registration essential</u></span></a><span>. </span><span> </span>
+LAST-MODIFIED:20250907T063942Z
+LOCATION:Geraldton WA\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Annual Walk Against Violence event (WAVe)
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251203T050000Z
+DTEND:20251203T070000Z
+DTSTAMP:20250908T104006Z
+UID:1cqie9rngqv1790o1cshvdj846@google.com
+CREATED:20250907T064105Z
+DESCRIPTION:<br><span>Wednesday 3</span><sup>rd</sup><span> December\, 1 – 
+ 3 pm\, </span><a target="_blank" href="https://mcusercontent.com/324d106427
+ 41d4519d8bac935/files/24aa3136-9510-e54e-2ccd-00d8fbdbe8f9/Flyer_2_hour_DV_
+ aware_MRAC.pdf"><span><u><strong>2-Hour DV-aware Workshop</strong></u></spa
+ n></a><span>\, in <strong>Geraldton</strong>\, will explain what domestic a
+ nd family violence is\; how to Recognise the Signs\; how to Respond Safely\
+ ; and Options for Referral. Organised by DV-Alert\, and delivered by Lifeli
+ ne\, at Murchison Region Aboriginal Corporation (MRAC\, 25 Crawford Street)
+ . Free\, open to anyone\, </span><a target="_blank" href="https://www.dvale
+ rt.org.au/enrolment-listings/cselif07995"><span><u>Registration essential</
+ u></span></a><span>.</span><span> </span>
+LAST-MODIFIED:20250907T064106Z
+LOCATION:25 Crawford St\, Spalding WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:2-Hour DV-aware Workshop
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251204T090000
+DTEND;TZID=Australia/Perth:20251204T170000
+RRULE:FREQ=DAILY;COUNT=2
+DTSTAMP:20250908T104006Z
+UID:1m2mqsg3bqlepld7nrrhlqce7n@google.com
+CREATED:20250907T064306Z
+DESCRIPTION:<br><a target="_blank" href="https://mcusercontent.com/324d1064
+ 2741d4519d8bac935/files/d9d1ad9a-fb93-c647-90bf-7b61b5e2169d/Flyer_2_day_Fi
+ rst_Nations_RA3_5_MRAC.pdf"><span><u><strong>DV-alert 2-Day First Nations R
+ e-engagement Workshop</strong></u></span></a><span>\, in <strong>Geraldton<
+ /strong>\, to learn how to recognise the signs of domestic and family viole
+ nce\, respond confidently\, and refer appropriately to support services rel
+ evant to Aboriginal and Torres Strait Islander communities. This is for fro
+ ntline workers. Organised by DV-Alert and delivered by Lifeline at Murchiso
+ n Region Aboriginal Corporation (MRAC\, 25 Crawford Street). Free\, </span>
+ <a target="_blank" href="https://www.dvalert.org.au/enrolment-listings/csel
+ if08001"><span><u>Registration essential</u></span></a><span>. </span>
+LAST-MODIFIED:20250907T064306Z
+LOCATION:25 Crawford St\, Spalding WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:DV-alert 2-Day First Nations Re-engagement Workshop
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251004T090000
+DTEND;TZID=Australia/Perth:20251004T103000
+RRULE:FREQ=MONTHLY;BYDAY=1SA
+DTSTAMP:20250908T104006Z
+UID:30lr7t748b2uve1ng95ccgrfb7@google.com
+CREATED:20250907T064950Z
+DESCRIPTION:<br><a target="_blank" href="https://www.facebook.com/Geraldton
+ GreenoughCWA"><span><u><strong>Country Women's Association (CWA) monthly me
+ eting</strong></u></span></a><span>\, in <strong>Geraldton</strong>. The CW
+ A of WA\, Geraldton-Greenough branch\, is about improving the wellbeing of 
+ all people\, both rural and metro\, by promoting courtesy\, co-operation\, 
+ and community inclusion. This branch meets on weekends to accommodate ladie
+ s who work. At the Solarium room at the Geraldton Cultural buildings (The R
+ esidency\, 321 Marine Terrace). The monthly meeting is followed by social c
+ ommunity craft time\, which also happens on the 3</span><sup>rd</sup><span>
+  Saturday morning of each month. All ladies welcome\; membership fees apply
+ . </span>
+LAST-MODIFIED:20250907T064950Z
+LOCATION:321 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Country Women's Association monthly meeting\, in Geraldton.
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250913T133000
+DTEND;TZID=Australia/Perth:20250913T153000
+RRULE:FREQ=WEEKLY;BYDAY=SA
+DTSTAMP:20250908T104006Z
+UID:3ba2h248h20u064gaddej6ssdm@google.com
+CREATED:20250907T065134Z
+DESCRIPTION:<br><a target="_blank" href="https://www.facebook.com/events/11
+ 70396374830309"><span><u><strong>Multicultural Parents Group</strong></u></
+ span></a><span>\, in <strong>Geraldton</strong>\, for sharing and discussin
+ g the parenting journey. An opportunity to learn something new about other 
+ languages\, cultures\, or parenting styles. Organised by The Geraldton Proj
+ ect\, at Mitchell Street Community Centre (75 Mitchell Street\, Spalding). 
+ Free\, everyone welcome\, to come and meet other families and let kids play
+ \, connect\, and celebrate culture. Includes hands on arts and crafts activ
+ ities\, story with music time (using different languages)\, and afternoon t
+ ea. </span>
+LAST-MODIFIED:20250907T065134Z
+LOCATION:75 Mitchell St\, Spalding WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Multicultural Parents Group\, in Geraldton
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250913T113000
+DTEND;TZID=Australia/Perth:20250913T130000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251013T155959Z;BYDAY=SA
+DTSTAMP:20250908T104006Z
+UID:62demsn4r4lair97nbggke9e7r@google.com
+CREATED:20250907T065828Z
+DESCRIPTION:<br><span>Monday 13</span><sup>th</sup><span> September\, 11:30
+  am – 1 pm (then weekly during school term)\, <strong>Table of Blessings</s
+ trong> in <strong>Bluff Point</strong>. A free community meal at St Lawrenc
+ e’s Catholic Church (Fitzgerald Hall\, 338 Chapman Road)\, everyone welcome
+ . Phone: 9923 1343 </span>
+LAST-MODIFIED:20250907T065829Z
+LOCATION:Fitzgerald Hall\, 338 Chapman Rd\, Bluff Point WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Table of Blessings in Bluff Point
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250922T130000
+DTEND;TZID=Australia/Perth:20250922T143000
+RRULE:FREQ=WEEKLY;WKST=SU;INTERVAL=2;BYDAY=MO
+DTSTAMP:20250908T104006Z
+UID:1014077vv4baj4eetig7vdsd82@google.com
+CREATED:20250907T070111Z
+DESCRIPTION:<br><span>Monday 22</span><sup>nd </sup><span>September\, 1 – 2
+ :30 pm (then fortnightly)\, </span><a target="_blank" href="https://www.wac
+ rh.uwa.edu.au/uploads/images/Events/CHATPACK%20Flyer%2023.06.2025.pdf"><spa
+ n><u><strong>Chat Pack: Talking with Stroke</strong></u></span></a><span> i
+ n <strong>Geraldton (and online)</strong>\, a friendly conversation group f
+ or people living with stroke or any kind of communication challenge\, to co
+ me along and chat over a cuppa. The group is run by stroke survivors and su
+ pported by trained volunteers. At the meeting room in the Geraldton Regiona
+ l Library (37 Marine Terrace). Online option also available. Affiliated wit
+ h Aphasia WA and supported by WA Centre for Rural Health (WACRH). Free\, no
+  registration necessary. </span>
+LAST-MODIFIED:20250907T070143Z
+LOCATION:37 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Chat Pack: Talking with Stroke
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250916T130000
+DTEND;TZID=Australia/Perth:20250916T143000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251013T155959Z;BYDAY=TU
+DTSTAMP:20250908T104006Z
+UID:28vq0nqnkjvm6aug9lkdsi8b8d@google.com
+CREATED:20250907T070311Z
+DESCRIPTION:<br><br><span>Tuesday 16</span><sup>th</sup><span> September\, 
+ 1 – 2:30 pm (then weekly in school term)</span><span><u><strong> </strong><
+ /u></span><br><a target="_blank" href="https://www.midwestcommunityliving.o
+ rg.au/event/melody-magic/2025-07-22/"><span><u><strong>Melody Magic</strong
+ ></u></span></a><span>\, in <strong>Geraldton</strong>\, an All Abilities C
+ hoir that will inspire and connect people through the joy of music and sing
+ ing. Facilitated by Coral Coast Music and hosted by Midwest Community Livin
+ g Association (MWCLA)\, at Coral Coast Music (4/1 Irene Street\, Mount Tarc
+ oola). Particularly for those with NDIS Funding\, but everyone who loves si
+ nging is welcome. Registration essential\, including payment of Term Fee ($
+ 50).</span>
+LAST-MODIFIED:20250907T070312Z
+LOCATION:4/1 Irene St\, Mount Tarcoola WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Melody Magic
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250918T133000
+DTEND;TZID=Australia/Perth:20250918T143000
+RRULE:FREQ=WEEKLY;BYDAY=TH
+DTSTAMP:20250908T104006Z
+UID:52r40o3ofd1oa0l6e9vrd7p0do@google.com
+CREATED:20250907T070512Z
+DESCRIPTION:<br><span>Tuesday 16</span><sup>th</sup><span> September\, 1:30
+  pm (then weekly)\, </span><a target="_blank" href="https://www.midwestcomm
+ unityliving.org.au/series/walkie-talkies/"><span><u><strong>Walkie Talkies<
+ /strong></u></span></a><span>\, a Walking Group<strong> </strong>in <strong
+ >Geraldton</strong>\, for those living with a disability\, and their suppor
+ t workers. Arranged by Midwest Community Living Association (MWCLA)\, and o
+ pen to non-MWCLA folk (please bring own support worker if required). Meet a
+ t MWCLA office (75 Marine Terrace). Free\, no registration required. Also h
+ appens each Thursday at 1:30 pm. </span>
+LAST-MODIFIED:20250907T070513Z
+LOCATION:75 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Walkie Talkies
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250916T153000
+DTEND;TZID=Australia/Perth:20250916T173000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251013T155959Z;BYDAY=TU
+DTSTAMP:20250908T104006Z
+UID:7r1hu8g053f54qbevct48cajvj@google.com
+CREATED:20250907T070644Z
+DESCRIPTION:<br><a target="_blank" href="https://www.midwestcommunityliving
+ .org.au/event/special-agent-society/2025-07-22/"><span><u><strong>Secret Ag
+ ent Society</strong></u></span></a><span>\, in <strong>Geraldton</strong>\,
+  a fun\, evidence-based program designed for young people with disability\,
+  aged 9–14. The Spy-themed small group program that helps young people buil
+ d emotional and social skills through games\, missions\, and teamwork. Arra
+ nged by Midwest Community Living Association (MWCLA)\, at their office (75 
+ Marine Terrace). Participants must be customers of MWCLA.</span>
+LAST-MODIFIED:20250907T070701Z
+LOCATION:75 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Secret Agent Society
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T090000
+DTEND;TZID=Australia/Perth:20250917T120000
+RRULE:FREQ=WEEKLY;WKST=SU;UNTIL=20251013T155959Z;BYDAY=WE
+DTSTAMP:20250908T104006Z
+UID:7l4nrr1r19map01hp012ecq847@google.com
+CREATED:20250907T070830Z
+DESCRIPTION:<br><a target="_blank" href="https://www.midwestcommunityliving
+ .org.au/event/first-aid-for-feelings/2025-07-23/"><span><u><strong>First Ai
+ d for Feelings</strong></u></span></a><span>\, in <strong>Geraldton</strong
+ >\, a supportive and inclusive 10-week group program designed specifically 
+ for people with disabilities to explore their emotions\, build emotional aw
+ areness\, and develop practical tools for emotional regulation. Arranged by
+  Midwest Community Living Association (MWCLA)\, at their office (75 Marine 
+ Terrace). Participants must be customers of MWCLA.</span>
+LAST-MODIFIED:20250907T070830Z
+LOCATION:75 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:First Aid for Feelings
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T113000
+DTEND;TZID=Australia/Perth:20250917T123000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DTSTAMP:20250908T104006Z
+UID:2ihj7cbiku0dmqfunko8ne3rv5@google.com
+CREATED:20250907T071017Z
+DESCRIPTION:<br><a target="_blank" href="https://www.facebook.com/photo/?fb
+ id=752132146947621"><span><u><strong>Taste &amp\; See Community Lunch</stro
+ ng></u></span></a><span>\, in <strong>Geraldton</strong>\, a free community
+  meal at Lighthouse Church (43 Shenton Street). Phone: 9964 4169. </span>
+LAST-MODIFIED:20250907T071017Z
+LOCATION:43 Shenton St\, Northbridge WA 6003\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Taste & See Community Lunch
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T120000
+DTEND;TZID=Australia/Perth:20250917T125000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DTSTAMP:20250908T104006Z
+UID:54pbaji2glcrh6j8qo1238firm@google.com
+CREATED:20250907T071202Z
+DESCRIPTION:<br><span>Wednesday 17</span><sup>th</sup><span> September\, 12
+  – 12:50 pm (then weekly)\, </span><a target="_blank" href="https://www.fac
+ ebook.com/share/p/1JPRhYHeh4/"><span><u><strong>AbleKids Adult Social Group
+ </strong></u></span></a><span>\, in <strong>Mount Tarcoola</strong>\, a gro
+ up for young adults (aged 18 – 25 years) to connect with others and boost t
+ heir social skills in a supportive\, relaxed space. Provided by AbleKids Oc
+ cupational Therapy at their clinic (1 Irene Street). Bookings required. </s
+ pan>
+LAST-MODIFIED:20250907T071202Z
+LOCATION:1 Irene St\, Mount Tarcoola WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:AbleKids Adult Social Group
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T130000
+DTEND;TZID=Australia/Perth:20250917T150000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DTSTAMP:20250908T104006Z
+UID:5qagi3o1s3jheokeq2slj06gf5@google.com
+CREATED:20250907T071542Z
+DESCRIPTION:<br><span>Wednesday 17</span><sup>th</sup><span> September\, 1 
+ – 3 pm (then weekly)\, <strong>Smart Recovery Group for Women</strong>\, in
+  <strong>Geraldton</strong>. Free\, practical support group that trains you
+  to champion your own behaviour change around alcohol and other drug use\, 
+ gambling\, or any behaviour of concern – so you can choose your own path to
+  a healthier future. You are welcome to attend as you need to. Offered by t
+ he WACHS Community Alcohol and Drug Service (CADS)\, at Campbell House (Bay
+ ly Street). Note: there is unfortunately now no group for Men. </span>
+LAST-MODIFIED:20250907T071543Z
+LOCATION:94 Chapman Rd\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Smart Recovery Group for Women\, in Geraldton
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T153000
+DTEND;TZID=Australia/Perth:20250917T163000
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DTSTAMP:20250908T104006Z
+UID:53q3c172j58iako52i68q175a6@google.com
+CREATED:20250907T072009Z
+DESCRIPTION:<br><span>Wednesday 17</span><sup>th</sup><span> September\, 3:
+ 30 – 4:30 pm (then weekly)\, </span><a target="_blank" href="https://www.fa
+ cebook.com/share/p/168frpkpBG/"><span><u><strong>All Abilities Pickle Ball<
+ /strong></u></span></a><span>\, in <strong>Geraldton</strong>. Pickle Ball 
+ for people with all abilities\, at QEII Seniors and Community Centre (88 Du
+ rlacher Street). $5 per player. </span>
+LAST-MODIFIED:20250907T072009Z
+LOCATION:88 Durlacher St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:All Abilities Pickle Ball
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T161500
+DTEND;TZID=Australia/Perth:20250917T171500
+RRULE:FREQ=WEEKLY;BYDAY=WE
+DTSTAMP:20250908T104006Z
+UID:52c6958kndlmhotfn1ksi59t4c@google.com
+CREATED:20250907T072128Z
+DESCRIPTION:<br><span>Wednesday 17</span><sup>th</sup><span> September\, 4:
+ 15 – 5:15 pm (then weekly)\, </span><a target="_blank" href="https://www.wa
+ crh.uwa.edu.au/uploads/images/Events/IPL%20Jul-Sep%202025_Flyer%20(3).pdf">
+ <span><u><strong>Interprofessional Learning (IPL) Sessions for Health Profe
+ ssional Students</strong></u></span></a><span>\, in <strong>Geraldton</stro
+ ng> and <strong>Online</strong>. Student and health professional facilitate
+ d sessions\, helping students to learn about a range of other health profes
+ sional roles\, so they gain insight into how to work with other professions
+  to improve patient / client care. Provided by WA Centre for Rural Health a
+ t WACRH (167 Fitzgerald Street) or online using MS Teams (for Midwest and G
+ ascoyne students outside of Geraldton). Registration essential. </span>
+LAST-MODIFIED:20250907T072128Z
+LOCATION:167 Fitzgerald St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Interprofessional Learning (IPL) Sessions for Health Professional S
+ tudents
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250914T183000
+DTEND;TZID=Australia/Perth:20250914T193000
+RRULE:FREQ=WEEKLY;WKST=SU;INTERVAL=2;BYDAY=SU
+DTSTAMP:20250908T104006Z
+UID:1kduv94es0eqa7cgjoql26s50i@google.com
+CREATED:20250907T072312Z
+DESCRIPTION:<br><span>Wednesday 14</span><sup>th</sup><span> September\, 6:
+ 30 – 7:30 pm (then fortnightly)\,<strong> </strong></span><a target="_blank
+ " href="https://www.ngala.com.au/events/youre-going-to-be-a-dad-10/"><span>
+ <u><strong>You're Going to be a Dad</strong></u></span></a><span>\, <strong
+ >Online</strong>\, offered every fortnight by Ngala Parenting Connection\, 
+ preparing dads for birth and fathering. Join other expectant dads\, to incr
+ ease your knowledge about babies and how to look after them in the early da
+ ys. Receive useful tips in making the adjustment to parenthood\, supporting
+  mum and how to give your baby the best start you can. Free\, registration 
+ essential. </span>
+LAST-MODIFIED:20250907T072313Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:You're Going to be a Dad\, Online
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250912T100000
+DTEND;TZID=Australia/Perth:20250912T113000
+RRULE:FREQ=WEEKLY;BYDAY=FR
+DTSTAMP:20250908T104006Z
+UID:751chq29ek9u6k4j2ncp4nj18k@google.com
+CREATED:20250907T073134Z
+DESCRIPTION:<br><span> 10 – 11:30 am weekly\, </span><a target="_blank" hre
+ f="https://www.midwestcommunityliving.org.au/event/bingo-2/2025-07-25/"><sp
+ an><u><strong>MWCLA Bingo</strong></u></span></a><span>\, in <strong>Gerald
+ ton</strong>\, for people of all abilities\, offering a welcoming and inclu
+ sive space where everyone (aged 16+) can join in the fun. Whether you’re a 
+ seasoned player or brand new to the game\, there’s a seat at the table for 
+ you. Arranged by Midwest Community Living Association (MWCLA)\, at their of
+ fice (75 Marine Terrace). Participants do not necessarily need to be custom
+ ers of MWCLA. Entry by Gold Coin donation. </span>
+LAST-MODIFIED:20250907T073134Z
+LOCATION:75 Marine Terrace\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:MWCLA Bingo
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250914T140000
+DTEND;TZID=Australia/Perth:20250914T150000
+RRULE:FREQ=WEEKLY;WKST=SU;INTERVAL=2;BYDAY=SU
+DTSTAMP:20250908T104006Z
+UID:00048732qoa2fcp28o85nsrv98@google.com
+CREATED:20250907T073409Z
+DESCRIPTION:<br><span>Sunday 14</span><sup>th</sup><span> September\, 2 – 3
+  pm (then fortnightly)\, <strong>Australian Youth Climate Coalition (AYCC) 
+ Meeting</strong>\, in <strong>Geraldton</strong>. An opportunity for young 
+ people aged 12-30 interested in climate issues to meet with other like-mind
+ ed young people. Organised by Australian Youth Climate Coalition (AYCC) at 
+ Pollinators (184 Marine Terrace). Any questions: </span><a target="_blank" 
+ href="mailto:geraldton@aycc.org.au"><span><u>geraldton@aycc.org.au</u></spa
+ n></a><span> </span>
+LAST-MODIFIED:20250907T073410Z
+LOCATION:184 Marine Terrace\, South Fremantle WA 6162\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Australian Youth Climate Coalition (AYCC) Meeting
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250917T090000
+DTEND;TZID=Australia/Perth:20250917T110000
+RRULE:FREQ=MONTHLY;UNTIL=20251015T155959Z;BYDAY=3WE
+DTSTAMP:20250908T104006Z
+UID:6o28mj8i17bj1889fb97qh32od@google.com
+CREATED:20250907T073751Z
+DESCRIPTION:<br><span>Wednesday 17</span><sup>th</sup><span> September\, 9 
+ – 11 am (then final session on 15</span><sup>th</sup><span> October)\, </sp
+ an><a target="_blank" href="https://www.eventbrite.com/e/carer-support-grou
+ p-geraldton-tickets-1215772752029"><span><u><strong>Carer Support Group</st
+ rong></u></span></a><span>\, in <strong>Geraldton</strong>\, a safe and wel
+ coming space for Adults who are supporting a family member or a friend expe
+ riencing mental health challenges\, to come together with others who unders
+ tand the challenges of caring for a loved one. Arranged by Helping Minds at
+  their office (76 Forrest Street). Free\, registration essential\, which is
+  an Expression of Interest process. </span>
+LAST-MODIFIED:20250907T073751Z
+LOCATION:HelpingMinds Geraldton\, 76 Forrest St\, Geraldton WA 6530\, Austr
+ alia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Carer Support Group
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20250925T093000Z
+DTEND:20250925T123000Z
+DTSTAMP:20250908T104006Z
+UID:44edcvpdtlkhpgsque76qo1lab@google.com
+CREATED:20250907T073937Z
+DESCRIPTION:<br><span>Thursday 25</span><sup>th</sup><span> September\, 5:3
+ 0 – 8:30 pm (then monthly and in school holidays)\, </span><a target="_blan
+ k" href="https://events.humanitix.com/food-truck-fiesta-2025"><span><u><str
+ ong>Food Truck Fiesta</strong></u></span></a><span>\, in <strong>Exmouth</s
+ trong>. Family-friendly local Food Truck Event with live music and alcohol-
+ free fun\, at Town Beach. Next Fiestas\, 2</span><sup>nd</sup><span>\, 9</s
+ pan><sup>th</sup><span>\, and 30</span><sup>th</sup><span> October. </span>
+LAST-MODIFIED:20250907T073937Z
+LOCATION:Town Beach\, Exmouth WA\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Food Truck Fiesta\, in Exmouth
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251002T093000Z
+DTEND:20251002T123000Z
+DTSTAMP:20250908T104006Z
+UID:1ulr0vt8nctkbt1idaeet5t4me@google.com
+CREATED:20250907T074005Z
+DESCRIPTION:<br><span>Thursday 25</span><sup>th</sup><span> September\, 5:3
+ 0 – 8:30 pm (then monthly and in school holidays)\, </span><a href="https:/
+ /www.google.com/url?q=https://events.humanitix.com/food-truck-fiesta-2025&a
+ mp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw1OsvX4QIlxjDREgeWEP
+ PJt" target="_blank"><span><u><strong>Food Truck Fiesta</strong></u></span>
+ </a><span>\, in <strong>Exmouth</strong>. Family-friendly local Food Truck 
+ Event with live music and alcohol-free fun\, at Town Beach. Next Fiestas\, 
+ 2</span><sup>nd</sup><span>\, 9</span><sup>th</sup><span>\, and 30</span><s
+ up>th</sup><span> October. </span>
+LAST-MODIFIED:20250907T074006Z
+LOCATION:Town Beach\, Exmouth WA\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Food Truck Fiesta\, in Exmouth
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251009T093000Z
+DTEND:20251009T123000Z
+DTSTAMP:20250908T104006Z
+UID:2mqpn4h47scjgmn7r9hh64b0hi@google.com
+CREATED:20250907T074021Z
+DESCRIPTION:<br><span>Thursday 25</span><sup>th</sup><span> September\, 5:3
+ 0 – 8:30 pm (then monthly and in school holidays)\, </span><a href="https:/
+ /www.google.com/url?q=https://events.humanitix.com/food-truck-fiesta-2025&a
+ mp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw1OsvX4QIlxjDREgeWEP
+ PJt" target="_blank"><span><u><strong>Food Truck Fiesta</strong></u></span>
+ </a><span>\, in <strong>Exmouth</strong>. Family-friendly local Food Truck 
+ Event with live music and alcohol-free fun\, at Town Beach. Next Fiestas\, 
+ 2</span><sup>nd</sup><span>\, 9</span><sup>th</sup><span>\, and 30</span><s
+ up>th</sup><span> October. </span>
+LAST-MODIFIED:20250907T074021Z
+LOCATION:Town Beach\, Exmouth WA\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Food Truck Fiesta\, in Exmouth
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251030T093000Z
+DTEND:20251030T123000Z
+DTSTAMP:20250908T104006Z
+UID:6hkas8uk2ohib3mlnu69kmf2al@google.com
+CREATED:20250907T074035Z
+DESCRIPTION:<br><span>Thursday 25</span><sup>th</sup><span> September\, 5:3
+ 0 – 8:30 pm (then monthly and in school holidays)\, </span><a href="https:/
+ /www.google.com/url?q=https://events.humanitix.com/food-truck-fiesta-2025&a
+ mp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw1OsvX4QIlxjDREgeWEP
+ PJt" target="_blank"><span><u><strong>Food Truck Fiesta</strong></u></span>
+ </a><span>\, in <strong>Exmouth</strong>. Family-friendly local Food Truck 
+ Event with live music and alcohol-free fun\, at Town Beach. Next Fiestas\, 
+ 2</span><sup>nd</sup><span>\, 9</span><sup>th</sup><span>\, and 30</span><s
+ up>th</sup><span> October. </span>
+LAST-MODIFIED:20250907T074036Z
+LOCATION:Town Beach\, Exmouth WA\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Food Truck Fiesta\, in Exmouth
+TRANSP:OPAQUE
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20250928T110000
+DTEND;TZID=Australia/Perth:20250928T150000
+RRULE:FREQ=MONTHLY;BYDAY=-1SU
+DTSTAMP:20250908T104006Z
+UID:6p98l1aii6oleruqo8c4vgqle9@google.com
+CREATED:20250907T074320Z
+DESCRIPTION:<br><span>Sunday 28</span><sup>th</sup><span> September\, 11 am
+ \, 1 pm\, 3 pm (then monthly)\, </span><a target="_blank" href="https://bat
+ avialongboat.org/"><span><u><strong>Batavia Replica Longboat Community Sail
+ ing Day</strong></u></span></a><span>\, in <strong>Geraldton</strong>. Take
+  a voyage back in time aboard the Batavia Longboat. From the front of the M
+ useum in the Batavia Marina. Sailings subject to weather and availability o
+ f volunteer crew. All welcome\, children must be over 6 and accompanied by 
+ an adult. Free\, but donations helpful. </span>
+LAST-MODIFIED:20250907T074320Z
+LOCATION:Museum of Geraldton\, 2 Museum Pl\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Batavia Replica Longboat Community Sailing Day
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251001T100000
+DTEND;TZID=Australia/Perth:20251001T110000
+RRULE:FREQ=MONTHLY;BYDAY=1WE
+DTSTAMP:20250908T104006Z
+UID:69iqfm343s6gv16hj0m16nrgd8@google.com
+CREATED:20250907T074834Z
+DESCRIPTION:<br><br><span>Wednesday 1</span><sup>st</sup><span> October\, 1
+ 0 – 11 am (then monthly)\, <strong>NDIS Community &amp\; Stakeholder Online
+  Update</strong>\, a state-wide virtual event open to all stakeholders from
+  disability related sectors across metro\, rural and remote regions of WA. 
+ These are for sharing NDIS updates and listening to challenges and achievem
+ ents from stakeholders.  </span><a target="_blank" href="mailto:COMMUNITY.E
+ NGAGEMENT@ndis.gov.au?subject=NDIS%20Community%20Stakeholder%20Update&amp\;
+ %20Stakeholder%20Update"><span><u>Email to Register and get the meeting lin
+ k</u></span></a><span>. </span>
+LAST-MODIFIED:20250907T074834Z
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:NDIS Community & Stakeholder Online Update
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART;TZID=Australia/Perth:20251007T093000
+DTEND;TZID=Australia/Perth:20251007T113000
+RRULE:FREQ=MONTHLY;BYDAY=1TU
+DTSTAMP:20250908T104006Z
+UID:368vgbgg0bvn68p529frddd5uu@google.com
+CREATED:20250907T075120Z
+DESCRIPTION:<br><span>Tuesday 7</span><sup>th</sup><span> October\, 9:30 – 
+ 11:30 am (then monthly)\,<strong> </strong></span><a target="_blank" href="
+ https://mcusercontent.com/324d10642741d4519d8bac935/files/8894f91d-16f3-2af
+ 0-c958-72da142fb57f/Carer_Support_Group_Geraldton_06082024_one_page.pdf"><s
+ pan><u><strong>Support Group for Carers of People Living with Dementia</str
+ ong></u></span></a><span>\, in <strong>Geraldton</strong>. An informal peer
+  support group for carers and supporters of people living with dementia\, t
+ o share with others experiencing a similar journey. Organised by Dementia A
+ ustralia\, at the Meeting Room of the QEII Seniors and Community Centre (88
+  Durlacher Street). </span>
+LAST-MODIFIED:20250907T075120Z
+LOCATION:88 Durlacher St\, Geraldton WA 6530\, Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Support Group for Carers of People Living with Dementia
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251015T090000Z
+DTEND:20251015T103000Z
+DTSTAMP:20250908T104006Z
+UID:6ddkko13dk9k3v7rvevblkj2de@google.com
+CREATED:20250907T075231Z
+DESCRIPTION:<br><span>Wednesday 15</span><sup>th</sup><span> October (then 
+ next is 5</span><sup>th</sup><span> November)\, 5 – 6:30 pm\, </span><a tar
+ get="_blank" href="https://www.facebook.com/events/1814140279343618"><span>
+ <u><strong>Sandwich Making for the Eat Up School Program</strong></u></span
+ ></a><span>\, in <strong>Geraldton</strong>. Research shows that 1 in 5 Aus
+ sie kids experience hunger\, which then makes it difficult for them to lear
+ n effectively and ultimately leads to disadvantage. Eat Up is a national pr
+ ogram providing sandwiches for schools\, to be distributed at lunchtime or 
+ throughout the day\, so that hunger need not be the experience of kids at o
+ ur schools. In Geraldton\, a team of folks from the Rotary Club of Batavia 
+ Coast\, Ngala\, and others\, make sandwiches for distribution to 12 local s
+ chools every 3 weeks during school terms at Ngala Midwest Training Room (24
+  Gregory Street). They’d welcome other volunteers to join them in this ende
+ avour. If you’re reading this\, and <strong>not based in Geraldton</strong>
+ \, but think you’d like the children in your community to benefit from this
+  program\, then </span><a target="_blank" href="https://mcusercontent.com/3
+ 24d10642741d4519d8bac935/files/f1b54d05-673f-5041-de1f-73e42a3640d2/Eat_Up_
+ Community_Volunteer_Program_July_2023.pdf"><span><u>here’s some more inform
+ ation</u></span></a><span>\, and Mel Edwards\, the Regional Teams Coordinat
+ or for Eat Up Australia (</span><a target="_blank" href="mailto:mel@eatup.o
+ rg.au"><span><u>mel@eatup.org.au</u></span></a><span>) would love to talk w
+ ith you. </span>
+LAST-MODIFIED:20250907T075231Z
+LOCATION:Rotary Club of Batavia Coast\, 291 Chapman Rd\, Geraldton WA 6530\
+ , Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Sandwich Making for the Eat Up School Program
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+DTSTART:20251105T090000Z
+DTEND:20251105T103000Z
+DTSTAMP:20250908T104006Z
+UID:6el78f0jj216jgns7erhr6pst4@google.com
+CREATED:20250907T075302Z
+DESCRIPTION:<br><span>Wednesday 15</span><sup>th</sup><span> October (then 
+ next is 5</span><sup>th</sup><span> November)\, 5 – 6:30 pm\, </span><a hre
+ f="https://www.google.com/url?q=https://www.facebook.com/events/18141402793
+ 43618&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw3M_MmyG9cWhQ
+ GZpT2sahmG" target="_blank"><span><u><strong>Sandwich Making for the Eat Up
+  School Program</strong></u></span></a><span>\, in <strong>Geraldton</stron
+ g>. Research shows that 1 in 5 Aussie kids experience hunger\, which then m
+ akes it difficult for them to learn effectively and ultimately leads to dis
+ advantage. Eat Up is a national program providing sandwiches for schools\, 
+ to be distributed at lunchtime or throughout the day\, so that hunger need 
+ not be the experience of kids at our schools. In Geraldton\, a team of folk
+ s from the Rotary Club of Batavia Coast\, Ngala\, and others\, make sandwic
+ hes for distribution to 12 local schools every 3 weeks during school terms 
+ at Ngala Midwest Training Room (24 Gregory Street). They’d welcome other vo
+ lunteers to join them in this endeavour. If you’re reading this\, and <stro
+ ng>not based in Geraldton</strong>\, but think you’d like the children in y
+ our community to benefit from this program\, then </span><a href="https://w
+ ww.google.com/url?q=https://mcusercontent.com/324d10642741d4519d8bac935/fil
+ es/f1b54d05-673f-5041-de1f-73e42a3640d2/Eat_Up_Community_Volunteer_Program_
+ July_2023.pdf&amp\;sa=D&amp\;source=calendar&amp\;usd=2&amp\;usg=AOvVaw2dcE
+ P6Vt-lYKdHg0r3WX3H" target="_blank"><span><u>here’s some more information</
+ u></span></a><span>\, and Mel Edwards\, the Regional Teams Coordinator for 
+ Eat Up Australia (</span><a href="mailto:mel@eatup.org.au" target="_blank">
+ <span><u>mel@eatup.org.au</u></span></a><span>) would love to talk with you
+ . </span>
+LAST-MODIFIED:20250907T075302Z
+LOCATION:Rotary Club of Batavia Coast\, 291 Chapman Rd\, Geraldton WA 6530\
+ , Australia
+SEQUENCE:0
+STATUS:CONFIRMED
+SUMMARY:Sandwich Making for the Eat Up School Program
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
